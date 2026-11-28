@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T11:14:15Z",
+  "updatedAt": "2026-11-28T20:38:58Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2093,12 +2093,48 @@
   ],
   "matches": [
     {
-      "id": "alcaraz_davis_cup_sf_2026",
+      "id": "alcaraz_davis_cup_f_2026",
       "playerId": "alcaraz",
       "opponentId": "TBD",
       "tournament": "Davis Cup Finals 2026",
-      "stage": "SF",
-      "startAt": "2026-11-28T12:00:00+01:00",
+      "stage": "F",
+      "startAt": "2026-11-29T15:00:00+01:00",
+      "surface": "indoor_hard",
+      "isLive": false,
+      "liveScore": null,
+      "status": "upcoming"
+    },
+    {
+      "id": "jodar_davis_cup_f_2026",
+      "playerId": "jodar",
+      "opponentId": "TBD",
+      "tournament": "Davis Cup Finals 2026",
+      "stage": "F",
+      "startAt": "2026-11-29T15:00:00+01:00",
+      "surface": "indoor_hard",
+      "isLive": false,
+      "liveScore": null,
+      "status": "upcoming"
+    },
+    {
+      "id": "musetti_davis_cup_f_2026",
+      "playerId": "musetti",
+      "opponentId": "TBD",
+      "tournament": "Davis Cup Finals 2026",
+      "stage": "F",
+      "startAt": "2026-11-29T15:00:00+01:00",
+      "surface": "indoor_hard",
+      "isLive": false,
+      "liveScore": null,
+      "status": "upcoming"
+    },
+    {
+      "id": "cobolli_davis_cup_f_2026",
+      "playerId": "cobolli",
+      "opponentId": "TBD",
+      "tournament": "Davis Cup Finals 2026",
+      "stage": "F",
+      "startAt": "2026-11-29T15:00:00+01:00",
       "surface": "indoor_hard",
       "isLive": false,
       "liveScore": null,
@@ -2112,9 +2148,9 @@
       "stage": "SF",
       "startAt": "2026-11-28T12:00:00+01:00",
       "surface": "indoor_hard",
-      "isLive": false,
-      "liveScore": null,
-      "status": "upcoming"
+      "status": "completed",
+      "result": "won",
+      "score": "6-2, 7-5"
     },
     {
       "id": "norrie_davis_cup_sf_2026",
@@ -2124,9 +2160,21 @@
       "stage": "SF",
       "startAt": "2026-11-28T12:00:00+01:00",
       "surface": "indoor_hard",
-      "isLive": false,
-      "liveScore": null,
-      "status": "upcoming"
+      "status": "completed",
+      "result": "lost",
+      "score": "2-6, 5-7"
+    },
+    {
+      "id": "alcaraz_davis_cup_sf_2026",
+      "playerId": "alcaraz",
+      "opponentId": "TBD",
+      "tournament": "Davis Cup Finals 2026",
+      "stage": "SF",
+      "startAt": "2026-11-28T14:00:00+01:00",
+      "surface": "indoor_hard",
+      "status": "completed",
+      "result": "won",
+      "score": "6-2, 6-1"
     },
     {
       "id": "musetti_davis_cup_sf_2026",
@@ -25300,11 +25348,11 @@
     },
     {
       "playerId": "alcaraz",
-      "nextMatchId": "alcaraz_davis_cup_sf_2026",
+      "nextMatchId": "alcaraz_davis_cup_f_2026",
       "lastMatchIds": [
+        "alcaraz_davis_cup_sf_2026",
         "alcaraz_atpfinals_f_2026",
-        "alcaraz_atpfinals_sf_2026",
-        "alcaraz_atpfinals_rr3_2026"
+        "alcaraz_atpfinals_sf_2026"
       ]
     },
     {
@@ -25372,7 +25420,7 @@
     },
     {
       "playerId": "musetti",
-      "nextMatchId": null,
+      "nextMatchId": "musetti_davis_cup_f_2026",
       "lastMatchIds": [
         "musetti_davis_cup_sf_2026",
         "musetti_davis_cup_qf_2026",
@@ -25381,7 +25429,7 @@
     },
     {
       "playerId": "cobolli",
-      "nextMatchId": null,
+      "nextMatchId": "cobolli_davis_cup_f_2026",
       "lastMatchIds": [
         "cobolli_davis_cup_sf_2026",
         "cobolli_davis_cup_qf_2026",
@@ -25498,11 +25546,11 @@
     },
     {
       "playerId": "norrie",
-      "nextMatchId": "norrie_davis_cup_sf_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
+        "norrie_davis_cup_sf_2026",
         "norrie_davis_cup_qf_2026",
-        "norrie_stockholm_r16_2026",
-        "norrie_stockholm_r32_2026"
+        "norrie_stockholm_r16_2026"
       ]
     },
     {
@@ -26078,11 +26126,11 @@
     },
     {
       "playerId": "jodar",
-      "nextMatchId": "jodar_davis_cup_sf_2026",
+      "nextMatchId": "jodar_davis_cup_f_2026",
       "lastMatchIds": [
+        "jodar_davis_cup_sf_2026",
         "jodar_davis_cup_qf_2026",
-        "jodar_atpfinals_rr3_2026",
-        "jodar_atpfinals_rr2_2026"
+        "jodar_atpfinals_rr3_2026"
       ]
     },
     {
