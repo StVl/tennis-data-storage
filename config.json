@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T17:06:25Z",
+  "updatedAt": "2026-11-29T18:02:07Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2100,32 +2100,8 @@
       "stage": "F",
       "startAt": "2026-11-29T17:40:00+01:00",
       "surface": "indoor_hard",
-      "isLive": false,
-      "liveScore": null,
-      "status": "upcoming"
-    },
-    {
-      "id": "jodar_davis_cup_f_2026",
-      "playerId": "jodar",
-      "opponentId": "musetti",
-      "tournament": "Davis Cup Finals 2026",
-      "stage": "F",
-      "startAt": "2026-11-29T15:00:00+01:00",
-      "surface": "indoor_hard",
       "isLive": true,
-      "liveScore": "7-6, 2-6",
-      "status": "upcoming"
-    },
-    {
-      "id": "musetti_davis_cup_f_2026",
-      "playerId": "musetti",
-      "opponentId": "jodar",
-      "tournament": "Davis Cup Finals 2026",
-      "stage": "F",
-      "startAt": "2026-11-29T15:00:00+01:00",
-      "surface": "indoor_hard",
-      "isLive": true,
-      "liveScore": "6-7, 6-2",
+      "liveScore": "1-2",
       "status": "upcoming"
     },
     {
@@ -2136,9 +2112,33 @@
       "stage": "F",
       "startAt": "2026-11-29T17:40:00+01:00",
       "surface": "indoor_hard",
-      "isLive": false,
-      "liveScore": null,
+      "isLive": true,
+      "liveScore": "2-1",
       "status": "upcoming"
+    },
+    {
+      "id": "musetti_davis_cup_f_2026",
+      "playerId": "musetti",
+      "opponentId": "jodar",
+      "tournament": "Davis Cup Finals 2026",
+      "stage": "F",
+      "startAt": "2026-11-29T15:00:00+01:00",
+      "surface": "indoor_hard",
+      "status": "completed",
+      "result": "won",
+      "score": "6-7, 6-2, 6-1"
+    },
+    {
+      "id": "jodar_davis_cup_f_2026",
+      "playerId": "jodar",
+      "opponentId": "musetti",
+      "tournament": "Davis Cup Finals 2026",
+      "stage": "F",
+      "startAt": "2026-11-29T15:00:00+01:00",
+      "surface": "indoor_hard",
+      "status": "completed",
+      "result": "lost",
+      "score": "7-6, 2-6, 1-6"
     },
     {
       "id": "jodar_davis_cup_sf_2026",
@@ -25420,11 +25420,11 @@
     },
     {
       "playerId": "musetti",
-      "nextMatchId": "musetti_davis_cup_f_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
+        "musetti_davis_cup_f_2026",
         "musetti_davis_cup_sf_2026",
-        "musetti_davis_cup_qf_2026",
-        "musetti_stockholm_sf_2026"
+        "musetti_davis_cup_qf_2026"
       ]
     },
     {
@@ -26126,11 +26126,11 @@
     },
     {
       "playerId": "jodar",
-      "nextMatchId": "jodar_davis_cup_f_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
+        "jodar_davis_cup_f_2026",
         "jodar_davis_cup_sf_2026",
-        "jodar_davis_cup_qf_2026",
-        "jodar_atpfinals_rr3_2026"
+        "jodar_davis_cup_qf_2026"
       ]
     },
     {
