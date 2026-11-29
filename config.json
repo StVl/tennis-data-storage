@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T22:02:50Z",
+  "updatedAt": "2026-11-29T10:20:10Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2095,7 +2095,7 @@
     {
       "id": "alcaraz_davis_cup_f_2026",
       "playerId": "alcaraz",
-      "opponentId": "TBD",
+      "opponentId": "cobolli",
       "tournament": "Davis Cup Finals 2026",
       "stage": "F",
       "startAt": "2026-11-29T15:00:00+01:00",
@@ -2107,7 +2107,7 @@
     {
       "id": "jodar_davis_cup_f_2026",
       "playerId": "jodar",
-      "opponentId": "TBD",
+      "opponentId": "musetti",
       "tournament": "Davis Cup Finals 2026",
       "stage": "F",
       "startAt": "2026-11-29T15:00:00+01:00",
@@ -2119,7 +2119,7 @@
     {
       "id": "musetti_davis_cup_f_2026",
       "playerId": "musetti",
-      "opponentId": "TBD",
+      "opponentId": "jodar",
       "tournament": "Davis Cup Finals 2026",
       "stage": "F",
       "startAt": "2026-11-29T15:00:00+01:00",
@@ -2131,7 +2131,7 @@
     {
       "id": "cobolli_davis_cup_f_2026",
       "playerId": "cobolli",
-      "opponentId": "TBD",
+      "opponentId": "alcaraz",
       "tournament": "Davis Cup Finals 2026",
       "stage": "F",
       "startAt": "2026-11-29T15:00:00+01:00",
@@ -26242,32 +26242,6 @@
     }
   ],
   "tournaments": [
-    {
-      "tournament": "davis_cup",
-      "name": "Davis Cup by Generali Finals",
-      "dates": {
-        "start": "2026-11-24",
-        "end": "2026-11-29"
-      },
-      "courtType": "indoor_hard",
-      "players": [
-        "alcaraz",
-        "jodar",
-        "cobolli",
-        "darderi",
-        "musetti",
-        "berrettini",
-        "zverev",
-        "struff",
-        "hanfmann",
-        "mensik",
-        "lehecka",
-        "machac",
-        "auger_aliassime",
-        "norrie"
-      ],
-      "status": "ongoing"
-    },
     {
       "tournament": "next_gen_atp_finals",
       "name": "Next Gen ATP Finals",

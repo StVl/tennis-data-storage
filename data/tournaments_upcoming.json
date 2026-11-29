@@ -1,32 +1,6 @@
 {
   "tournaments": [
     {
-      "tournament": "davis_cup",
-      "name": "Davis Cup by Generali Finals",
-      "dates": {
-        "start": "2026-11-24",
-        "end": "2026-11-29"
-      },
-      "courtType": "indoor_hard",
-      "players": [
-        "alcaraz",
-        "jodar",
-        "cobolli",
-        "darderi",
-        "musetti",
-        "berrettini",
-        "zverev",
-        "struff",
-        "hanfmann",
-        "mensik",
-        "lehecka",
-        "machac",
-        "auger_aliassime",
-        "norrie"
-      ],
-      "status": "ongoing"
-    },
-    {
       "tournament": "next_gen_atp_finals",
       "name": "Next Gen ATP Finals",
       "dates": {
