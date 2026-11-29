@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T18:02:07Z",
+  "updatedAt": "2026-11-29T19:02:42Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2101,7 +2101,7 @@
       "startAt": "2026-11-29T17:40:00+01:00",
       "surface": "indoor_hard",
       "isLive": true,
-      "liveScore": "1-2",
+      "liveScore": "6-2, 5-4",
       "status": "upcoming"
     },
     {
@@ -2113,7 +2113,7 @@
       "startAt": "2026-11-29T17:40:00+01:00",
       "surface": "indoor_hard",
       "isLive": true,
-      "liveScore": "2-1",
+      "liveScore": "2-6, 4-5",
       "status": "upcoming"
     },
     {
