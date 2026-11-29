@@ -1,28 +1,3 @@
 {
-  "matches": [
-    {
-      "id": "alcaraz_davis_cup_f_2026",
-      "playerId": "alcaraz",
-      "opponentId": "cobolli",
-      "tournament": "Davis Cup Finals 2026",
-      "stage": "F",
-      "startAt": "2026-11-29T17:40:00+01:00",
-      "surface": "indoor_hard",
-      "isLive": true,
-      "liveScore": "6-2, 5-4",
-      "status": "upcoming"
-    },
-    {
-      "id": "cobolli_davis_cup_f_2026",
-      "playerId": "cobolli",
-      "opponentId": "alcaraz",
-      "tournament": "Davis Cup Finals 2026",
-      "stage": "F",
-      "startAt": "2026-11-29T17:40:00+01:00",
-      "surface": "indoor_hard",
-      "isLive": true,
-      "liveScore": "2-6, 4-5",
-      "status": "upcoming"
-    }
-  ]
+  "matches": []
 }

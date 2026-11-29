@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T19:02:42Z",
+  "updatedAt": "2026-11-29T20:01:22Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2100,9 +2100,9 @@
       "stage": "F",
       "startAt": "2026-11-29T17:40:00+01:00",
       "surface": "indoor_hard",
-      "isLive": true,
-      "liveScore": "6-2, 5-4",
-      "status": "upcoming"
+      "status": "completed",
+      "result": "won",
+      "score": "6-2, 7-6(4)"
     },
     {
       "id": "cobolli_davis_cup_f_2026",
@@ -2112,9 +2112,9 @@
       "stage": "F",
       "startAt": "2026-11-29T17:40:00+01:00",
       "surface": "indoor_hard",
-      "isLive": true,
-      "liveScore": "2-6, 4-5",
-      "status": "upcoming"
+      "status": "completed",
+      "result": "lost",
+      "score": "2-6, 6-7(4)"
     },
     {
       "id": "musetti_davis_cup_f_2026",
@@ -25348,11 +25348,11 @@
     },
     {
       "playerId": "alcaraz",
-      "nextMatchId": "alcaraz_davis_cup_f_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
+        "alcaraz_davis_cup_f_2026",
         "alcaraz_davis_cup_sf_2026",
-        "alcaraz_atpfinals_f_2026",
-        "alcaraz_atpfinals_sf_2026"
+        "alcaraz_atpfinals_f_2026"
       ]
     },
     {
@@ -25429,11 +25429,11 @@
     },
     {
       "playerId": "cobolli",
-      "nextMatchId": "cobolli_davis_cup_f_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
+        "cobolli_davis_cup_f_2026",
         "cobolli_davis_cup_sf_2026",
-        "cobolli_davis_cup_qf_2026",
-        "cobolli_atpfinals_rr3_2026"
+        "cobolli_davis_cup_qf_2026"
       ]
     },
     {
