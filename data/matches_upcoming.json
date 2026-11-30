@@ -9,8 +9,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-11-30T19:15:00+01:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "6-4, 0-2"
     }
   ]
 }
