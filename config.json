@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T20:07:42Z",
+  "updatedAt": "2026-12-01T21:04:23Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2099,7 +2099,7 @@
       "tournament": "Soma Bay 2 Challenger 2026",
       "stage": "R2",
       "surface": "outdoor_hard",
-      "startAt": "2026-12-02T12:30:00+02:00",
+      "startAt": "2026-12-02T11:00:00+02:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
