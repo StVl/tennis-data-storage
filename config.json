@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T14:04:25Z",
+  "updatedAt": "2026-12-01T15:17:45Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2092,6 +2092,18 @@
     }
   ],
   "matches": [
+    {
+      "id": "misolic_soma_bay_qf_2026",
+      "playerId": "misolic",
+      "opponentId": "TBD",
+      "tournament": "Soma Bay 2 Challenger 2026",
+      "stage": "QF",
+      "surface": "outdoor_hard",
+      "startAt": "2026-12-02T11:30:00+02:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
     {
       "id": "alcaraz_davis_cup_f_2026",
       "playerId": "alcaraz",
@@ -26101,7 +26113,7 @@
     },
     {
       "playerId": "misolic",
-      "nextMatchId": null,
+      "nextMatchId": "misolic_soma_bay_qf_2026",
       "lastMatchIds": [
         "misolic_usopen_r128_2026"
       ]
