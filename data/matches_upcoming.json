@@ -1,16 +1,3 @@
 {
-  "matches": [
-    {
-      "id": "kartal_angers_r1_2026",
-      "playerId": "kartal",
-      "opponentId": "TBD",
-      "tournament": "Open Angers Loire Trélazé 2026",
-      "stage": "R1",
-      "surface": "indoor_hard",
-      "startAt": "2026-11-30T19:15:00+01:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "6-4, 0-2"
-    }
-  ]
+  "matches": []
 }

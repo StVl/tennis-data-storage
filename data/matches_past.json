@@ -1,6 +1,18 @@
 {
   "matches": [
     {
+      "id": "kartal_angers_r1_2026",
+      "playerId": "kartal",
+      "opponentId": "TBD",
+      "tournament": "Open Angers Loire Trélazé 2026",
+      "stage": "R1",
+      "surface": "indoor_hard",
+      "startAt": "2026-11-30T19:15:00+01:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-0, 6-2"
+    },
+    {
       "id": "alcaraz_davis_cup_f_2026",
       "playerId": "alcaraz",
       "opponentId": "cobolli",
