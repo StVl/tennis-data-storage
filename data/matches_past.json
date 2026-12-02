@@ -1,6 +1,18 @@
 {
   "matches": [
     {
+      "id": "misolic_soma_bay_qf_2026",
+      "playerId": "misolic",
+      "opponentId": "TBD",
+      "tournament": "Soma Bay 2 Challenger 2026",
+      "stage": "R2",
+      "surface": "outdoor_hard",
+      "startAt": "2026-12-02T11:00:00+02:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-4, 6-4"
+    },
+    {
       "id": "kartal_angers_r2_2026",
       "playerId": "kartal",
       "opponentId": "TBD",

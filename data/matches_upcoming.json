@@ -11,18 +11,6 @@
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
-    },
-    {
-      "id": "misolic_soma_bay_qf_2026",
-      "playerId": "misolic",
-      "opponentId": "TBD",
-      "tournament": "Soma Bay 2 Challenger 2026",
-      "stage": "R2",
-      "surface": "outdoor_hard",
-      "startAt": "2026-12-02T11:00:00+02:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
     }
   ]
 }

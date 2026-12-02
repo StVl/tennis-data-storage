@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T12:07:19Z",
+  "updatedAt": "2026-12-02T15:03:53Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2100,9 +2100,9 @@
       "stage": "R2",
       "surface": "outdoor_hard",
       "startAt": "2026-12-02T11:00:00+02:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "status": "completed",
+      "result": "won",
+      "score": "6-4, 6-4"
     },
     {
       "id": "misolic_soma_bay_r1_2026",
@@ -26125,8 +26125,9 @@
     },
     {
       "playerId": "misolic",
-      "nextMatchId": "misolic_soma_bay_qf_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
+        "misolic_soma_bay_qf_2026",
         "misolic_soma_bay_r1_2026",
         "misolic_usopen_r128_2026"
       ]
