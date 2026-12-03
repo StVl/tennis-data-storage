@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T08:02:53Z",
+  "updatedAt": "2026-12-03T08:08:11Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -543,8 +543,8 @@
         "latestInterview": "https://www.atptour.com/en/players/jack-draper/d0e4/overview"
       },
       "ranking": {
-        "current": 159,
-        "seasonDelta": -137,
+        "current": 158,
+        "seasonDelta": -136,
         "trend": "down"
       },
       "ytdPoints": 360,
@@ -763,8 +763,8 @@
         "latestInterview": "https://www.atptour.com/en/players/gabriel-diallo/d0gs/overview"
       },
       "ranking": {
-        "current": 165,
-        "seasonDelta": -98,
+        "current": 164,
+        "seasonDelta": -97,
         "trend": "stable"
       },
       "ytdPoints": 339,
@@ -903,8 +903,8 @@
         "latestInterview": "https://www.atptour.com/en/players/adrian-mannarino/ma38/overview"
       },
       "ranking": {
-        "current": 60,
-        "seasonDelta": -13,
+        "current": 59,
+        "seasonDelta": -12,
         "trend": "down"
       },
       "ytdPoints": 898,
@@ -943,8 +943,8 @@
         "latestInterview": "https://www.atptour.com/en/players/alexei-popyrin/pd44/overview"
       },
       "ranking": {
-        "current": 129,
-        "seasonDelta": -80,
+        "current": 128,
+        "seasonDelta": -79,
         "trend": "stable"
       },
       "ytdPoints": 448,
@@ -1003,8 +1003,8 @@
         "latestInterview": "https://www.atptour.com/en/players/fabian-marozsan/m0fb/overview"
       },
       "ranking": {
-        "current": 63,
-        "seasonDelta": -23,
+        "current": 62,
+        "seasonDelta": -22,
         "trend": "down"
       },
       "ytdPoints": 875,
@@ -1163,8 +1163,8 @@
         "latestInterview": "https://www.atptour.com/en/players/tomas-machac/m0tc/overview"
       },
       "ranking": {
-        "current": 59,
-        "seasonDelta": -20,
+        "current": 58,
+        "seasonDelta": -19,
         "trend": "up"
       },
       "ytdPoints": 899,
@@ -1183,8 +1183,8 @@
         "latestInterview": "https://www.atptour.com/en/players/ethan-quinn/q0et/overview"
       },
       "ranking": {
-        "current": 68,
-        "seasonDelta": 36,
+        "current": 67,
+        "seasonDelta": 37,
         "trend": "down"
       },
       "ytdPoints": 831,
@@ -1203,8 +1203,8 @@
         "latestInterview": "https://www.atptour.com/en/players/giovanni-mpetshi-perricard/m0gp/overview"
       },
       "ranking": {
-        "current": 142,
-        "seasonDelta": -75,
+        "current": 143,
+        "seasonDelta": -76,
         "trend": "up"
       },
       "ytdPoints": 411,
@@ -1223,8 +1223,8 @@
         "latestInterview": "https://www.atptour.com/en/players/miomir-kecmanovic/ke44/overview"
       },
       "ranking": {
-        "current": 64,
-        "seasonDelta": -8,
+        "current": 63,
+        "seasonDelta": -7,
         "trend": "down"
       },
       "ytdPoints": 871,
@@ -1243,8 +1243,8 @@
         "latestInterview": "https://www.atptour.com/en/players/ignacio-buse/b0ig/overview"
       },
       "ranking": {
-        "current": 33,
-        "seasonDelta": 116,
+        "current": 32,
+        "seasonDelta": 117,
         "trend": "up"
       },
       "ytdPoints": 1495,
@@ -1283,8 +1283,8 @@
         "latestInterview": "https://www.atptour.com/en/players/yannick-hanfmann/hb24/overview"
       },
       "ranking": {
-        "current": 67,
-        "seasonDelta": 32,
+        "current": 66,
+        "seasonDelta": 33,
         "trend": "down"
       },
       "ytdPoints": 835,
@@ -1463,8 +1463,8 @@
         "latestInterview": "https://www.atptour.com/en/players/vit-kopriva/k0vi/overview"
       },
       "ranking": {
-        "current": 69,
-        "seasonDelta": 38,
+        "current": 68,
+        "seasonDelta": 39,
         "trend": "down"
       },
       "ytdPoints": 828,
@@ -1523,8 +1523,8 @@
         "latestInterview": "https://www.atptour.com/en/players/mattia-bellucci/b0mb/overview"
       },
       "ranking": {
-        "current": 62,
-        "seasonDelta": 19,
+        "current": 61,
+        "seasonDelta": 20,
         "trend": "up"
       },
       "ytdPoints": 879,
@@ -1743,8 +1743,8 @@
         "latestInterview": "https://www.atptour.com/en/players/aleksandar-vukic/v0av/overview"
       },
       "ranking": {
-        "current": 140,
-        "seasonDelta": -40,
+        "current": 141,
+        "seasonDelta": -41,
         "trend": "down"
       },
       "ytdPoints": 418,
@@ -1763,8 +1763,8 @@
         "latestInterview": "https://www.atptour.com/en/players/aleksandar-kovacevic/k0ak/overview"
       },
       "ranking": {
-        "current": 85,
-        "seasonDelta": 9,
+        "current": 84,
+        "seasonDelta": 10,
         "trend": "down"
       },
       "ytdPoints": 693,
@@ -1803,8 +1803,8 @@
         "latestInterview": "https://www.atptour.com/en/players/francisco-comesana/c0fc/overview"
       },
       "ranking": {
-        "current": 137,
-        "seasonDelta": -34,
+        "current": 138,
+        "seasonDelta": -35,
         "trend": "down"
       },
       "ytdPoints": 421,
@@ -1883,8 +1883,8 @@
         "latestInterview": "https://www.atptour.com/en/players/matteo-berrettini/be24/overview"
       },
       "ranking": {
-        "current": 43,
-        "seasonDelta": 17,
+        "current": 42,
+        "seasonDelta": 18,
         "trend": "stable"
       },
       "ytdPoints": 1223,
@@ -1903,8 +1903,8 @@
         "latestInterview": "https://www.atptour.com/en/players/grigor-dimitrov/d875/overview"
       },
       "ranking": {
-        "current": 136,
-        "seasonDelta": -109,
+        "current": 137,
+        "seasonDelta": -110,
         "trend": "stable"
       },
       "ytdPoints": 422,
@@ -1923,8 +1923,8 @@
         "latestInterview": "https://www.atptour.com/en/players/alexandre-muller/m0am/overview"
       },
       "ranking": {
-        "current": 158,
-        "seasonDelta": -63,
+        "current": 157,
+        "seasonDelta": -62,
         "trend": "down"
       },
       "ytdPoints": 361,
@@ -1947,7 +1947,7 @@
         "seasonDelta": 23,
         "trend": "down"
       },
-      "ytdPoints": 707,
+      "ytdPoints": 693,
       "seasonPoints": 634
     },
     {
@@ -2003,8 +2003,8 @@
         "latestInterview": "https://www.atptour.com/en/players/stan-wawrinka/w344/overview"
       },
       "ranking": {
-        "current": 164,
-        "seasonDelta": -37,
+        "current": 162,
+        "seasonDelta": -35,
         "trend": "down"
       },
       "ytdPoints": 343,
@@ -2063,8 +2063,8 @@
         "latestInterview": "https://www.atptour.com/en/players/clement-tabur/overview"
       },
       "ranking": {
-        "current": 183,
-        "seasonDelta": 64,
+        "current": 182,
+        "seasonDelta": 65,
         "trend": "up"
       },
       "ytdPoints": 308,

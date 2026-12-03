@@ -194,8 +194,8 @@
     },
     {
       "playerId": "draper",
-      "current": 159,
-      "seasonDelta": -137,
+      "current": 158,
+      "seasonDelta": -136,
       "trend": "down",
       "ytdPoints": 360,
       "seasonPoints": -90
@@ -282,8 +282,8 @@
     },
     {
       "playerId": "diallo",
-      "current": 165,
-      "seasonDelta": -98,
+      "current": 164,
+      "seasonDelta": -97,
       "trend": "stable",
       "ytdPoints": 339,
       "seasonPoints": 332
@@ -338,8 +338,8 @@
     },
     {
       "playerId": "mannarino",
-      "current": 60,
-      "seasonDelta": -13,
+      "current": 59,
+      "seasonDelta": -12,
       "trend": "down",
       "ytdPoints": 898,
       "seasonPoints": 533
@@ -354,8 +354,8 @@
     },
     {
       "playerId": "popyrin",
-      "current": 129,
-      "seasonDelta": -80,
+      "current": 128,
+      "seasonDelta": -79,
       "trend": "stable",
       "ytdPoints": 448,
       "seasonPoints": 208
@@ -378,8 +378,8 @@
     },
     {
       "playerId": "marozsan",
-      "current": 63,
-      "seasonDelta": -23,
+      "current": 62,
+      "seasonDelta": -22,
       "trend": "down",
       "ytdPoints": 875,
       "seasonPoints": 410
@@ -442,40 +442,40 @@
     },
     {
       "playerId": "machac",
-      "current": 59,
-      "seasonDelta": -20,
+      "current": 58,
+      "seasonDelta": -19,
       "trend": "up",
       "ytdPoints": 899,
       "seasonPoints": 424
     },
     {
       "playerId": "quinn",
-      "current": 68,
-      "seasonDelta": 36,
+      "current": 67,
+      "seasonDelta": 37,
       "trend": "down",
       "ytdPoints": 831,
       "seasonPoints": 841
     },
     {
       "playerId": "mpetshi_perricard",
-      "current": 142,
-      "seasonDelta": -75,
+      "current": 143,
+      "seasonDelta": -76,
       "trend": "up",
       "ytdPoints": 411,
       "seasonPoints": 305
     },
     {
       "playerId": "kecmanovic",
-      "current": 64,
-      "seasonDelta": -8,
+      "current": 63,
+      "seasonDelta": -7,
       "trend": "down",
       "ytdPoints": 871,
       "seasonPoints": 600
     },
     {
       "playerId": "buse",
-      "current": 33,
-      "seasonDelta": 116,
+      "current": 32,
+      "seasonDelta": 117,
       "trend": "up",
       "ytdPoints": 1495,
       "seasonPoints": 1435
@@ -490,8 +490,8 @@
     },
     {
       "playerId": "hanfmann",
-      "current": 67,
-      "seasonDelta": 32,
+      "current": 66,
+      "seasonDelta": 33,
       "trend": "down",
       "ytdPoints": 835,
       "seasonPoints": 883
@@ -562,8 +562,8 @@
     },
     {
       "playerId": "kopriva",
-      "current": 69,
-      "seasonDelta": 38,
+      "current": 68,
+      "seasonDelta": 39,
       "trend": "down",
       "ytdPoints": 828,
       "seasonPoints": 814
@@ -586,8 +586,8 @@
     },
     {
       "playerId": "bellucci",
-      "current": 62,
-      "seasonDelta": 19,
+      "current": 61,
+      "seasonDelta": 20,
       "trend": "up",
       "ytdPoints": 879,
       "seasonPoints": 754
@@ -674,16 +674,16 @@
     },
     {
       "playerId": "vukic",
-      "current": 140,
-      "seasonDelta": -40,
+      "current": 141,
+      "seasonDelta": -41,
       "trend": "down",
       "ytdPoints": 418,
       "seasonPoints": 357
     },
     {
       "playerId": "kovacevic",
-      "current": 85,
-      "seasonDelta": 9,
+      "current": 84,
+      "seasonDelta": 10,
       "trend": "down",
       "ytdPoints": 693,
       "seasonPoints": 603
@@ -698,8 +698,8 @@
     },
     {
       "playerId": "comesana",
-      "current": 137,
-      "seasonDelta": -34,
+      "current": 138,
+      "seasonDelta": -35,
       "trend": "down",
       "ytdPoints": 421,
       "seasonPoints": 355
@@ -730,24 +730,24 @@
     },
     {
       "playerId": "berrettini",
-      "current": 43,
-      "seasonDelta": 17,
+      "current": 42,
+      "seasonDelta": 18,
       "trend": "stable",
       "ytdPoints": 1223,
       "seasonPoints": 563
     },
     {
       "playerId": "dimitrov",
-      "current": 136,
-      "seasonDelta": -109,
+      "current": 137,
+      "seasonDelta": -110,
       "trend": "stable",
       "ytdPoints": 422,
       "seasonPoints": -408
     },
     {
       "playerId": "muller",
-      "current": 158,
-      "seasonDelta": -63,
+      "current": 157,
+      "seasonDelta": -62,
       "trend": "down",
       "ytdPoints": 361,
       "seasonPoints": 171
@@ -757,7 +757,7 @@
       "current": 83,
       "seasonDelta": 23,
       "trend": "down",
-      "ytdPoints": 707,
+      "ytdPoints": 693,
       "seasonPoints": 634
     },
     {
@@ -778,8 +778,8 @@
     },
     {
       "playerId": "wawrinka",
-      "current": 164,
-      "seasonDelta": -37,
+      "current": 162,
+      "seasonDelta": -35,
       "trend": "down",
       "ytdPoints": 343,
       "seasonPoints": 276
@@ -802,8 +802,8 @@
     },
     {
       "playerId": "tabur",
-      "current": 183,
-      "seasonDelta": 64,
+      "current": 182,
+      "seasonDelta": 65,
       "trend": "up",
       "ytdPoints": 308,
       "seasonPoints": 245
@@ -891,7 +891,7 @@
       "tour": "wta",
       "current": 12,
       "trend": "stable",
-      "ytdPoints": 3004
+      "ytdPoints": 3001
     },
     {
       "playerId": "jovic",
@@ -1094,7 +1094,7 @@
       "tour": "wta",
       "current": 42,
       "trend": "down",
-      "ytdPoints": 1223
+      "ytdPoints": 1207
     },
     {
       "playerId": "birrell",
@@ -1108,7 +1108,7 @@
       "tour": "wta",
       "current": 37,
       "trend": "down",
-      "ytdPoints": 1296
+      "ytdPoints": 1292
     },
     {
       "playerId": "samsonova",
