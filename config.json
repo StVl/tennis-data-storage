@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T08:08:11Z",
+  "updatedAt": "2026-12-03T08:11:01Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2092,6 +2092,18 @@
     }
   ],
   "matches": [
+    {
+      "id": "misolic_soma_bay_sf_2026",
+      "playerId": "misolic",
+      "opponentId": "TBD",
+      "tournament": "Soma Bay 2 Challenger 2026",
+      "stage": "SF",
+      "surface": "outdoor_hard",
+      "startAt": "2026-12-04T10:00:00+02:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
     {
       "id": "misolic_soma_bay_qf_2026",
       "playerId": "misolic",
@@ -26125,7 +26137,7 @@
     },
     {
       "playerId": "misolic",
-      "nextMatchId": null,
+      "nextMatchId": "misolic_soma_bay_sf_2026",
       "lastMatchIds": [
         "misolic_soma_bay_qf_2026",
         "misolic_soma_bay_r1_2026",

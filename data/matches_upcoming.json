@@ -1,13 +1,13 @@
 {
   "matches": [
     {
-      "id": "kartal_angers_r3_2026",
-      "playerId": "kartal",
+      "id": "misolic_soma_bay_sf_2026",
+      "playerId": "misolic",
       "opponentId": "TBD",
-      "tournament": "Open Angers Loire Trélazé 2026",
-      "stage": "R3",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-03T11:00:00+01:00",
+      "tournament": "Soma Bay 2 Challenger 2026",
+      "stage": "SF",
+      "surface": "outdoor_hard",
+      "startAt": "2026-12-04T10:00:00+02:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null

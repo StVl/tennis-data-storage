@@ -1,6 +1,18 @@
 {
   "matches": [
     {
+      "id": "kartal_angers_r3_2026",
+      "playerId": "kartal",
+      "opponentId": "TBD",
+      "tournament": "Open Angers Loire Trélazé 2026",
+      "stage": "R3",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-02T16:50:00+01:00",
+      "status": "completed",
+      "result": "won",
+      "score": "4-6, 7-5, 6-1"
+    },
+    {
       "id": "misolic_soma_bay_qf_2026",
       "playerId": "misolic",
       "opponentId": "TBD",
