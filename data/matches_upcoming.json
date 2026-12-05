@@ -1,25 +1,13 @@
 {
   "matches": [
     {
-      "id": "misolic_soma_bay_semifinal_2026",
+      "id": "misolic_soma_bay_final_2026",
       "playerId": "misolic",
       "opponentId": "TBD",
       "tournament": "Soma Bay 2 Challenger 2026",
-      "stage": "SF",
+      "stage": "F",
       "surface": "outdoor_hard",
-      "startAt": "2026-12-05T13:00:00+02:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "kartal_angers_qf_2026",
-      "playerId": "kartal",
-      "opponentId": "TBD",
-      "tournament": "Open Angers Loire Trélazé 2026",
-      "stage": "QF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-04T18:30:00+01:00",
+      "startAt": "2026-12-06T14:00:00+02:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
