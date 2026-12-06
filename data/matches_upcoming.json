@@ -1,16 +1,3 @@
 {
-  "matches": [
-    {
-      "id": "misolic_soma_bay_final_2026",
-      "playerId": "misolic",
-      "opponentId": "TBD",
-      "tournament": "Soma Bay 2 Challenger 2026",
-      "stage": "F",
-      "surface": "outdoor_hard",
-      "startAt": "2026-12-06T14:00:00+02:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    }
-  ]
+  "matches": []
 }
