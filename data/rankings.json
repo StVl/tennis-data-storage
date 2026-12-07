@@ -234,9 +234,9 @@
     },
     {
       "playerId": "rune",
-      "current": 318,
+      "current": 321,
       "seasonDelta": -332,
-      "trend": "up",
+      "trend": "down",
       "ytdPoints": 170,
       "seasonPoints": -750
     },
@@ -514,7 +514,7 @@
     },
     {
       "playerId": "opelka",
-      "current": 277,
+      "current": 278,
       "seasonDelta": -175,
       "trend": "down",
       "ytdPoints": 200,
@@ -642,7 +642,7 @@
     },
     {
       "playerId": "bautista_agut",
-      "current": 246,
+      "current": 249,
       "seasonDelta": -182,
       "trend": "down",
       "ytdPoints": 233,
@@ -762,7 +762,7 @@
     },
     {
       "playerId": "kypson",
-      "current": 247,
+      "current": 250,
       "seasonDelta": 35,
       "trend": "down",
       "ytdPoints": 233,
@@ -794,7 +794,7 @@
     },
     {
       "playerId": "garin",
-      "current": 254,
+      "current": 261,
       "seasonDelta": -155,
       "trend": "down",
       "ytdPoints": 224,
@@ -891,7 +891,7 @@
       "tour": "wta",
       "current": 12,
       "trend": "stable",
-      "ytdPoints": 3001
+      "ytdPoints": 2987
     },
     {
       "playerId": "jovic",
@@ -1099,7 +1099,7 @@
     {
       "playerId": "birrell",
       "tour": "wta",
-      "current": 48,
+      "current": 47,
       "trend": "down",
       "ytdPoints": 1137
     },
@@ -1120,14 +1120,14 @@
     {
       "playerId": "baptiste",
       "tour": "wta",
-      "current": 46,
+      "current": 45,
       "trend": "stable",
       "ytdPoints": 1153
     },
     {
       "playerId": "krejcikova",
       "tour": "wta",
-      "current": 49,
+      "current": 48,
       "trend": "down",
       "ytdPoints": 1133
     },
@@ -1148,9 +1148,9 @@
     {
       "playerId": "kartal",
       "tour": "wta",
-      "current": 53,
-      "trend": "down",
-      "ytdPoints": 1097
+      "current": 50,
+      "trend": "up",
+      "ytdPoints": 1124
     },
     {
       "playerId": "starodubtseva",

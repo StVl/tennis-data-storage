@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T07:24:31Z",
+  "updatedAt": "2026-12-07T07:26:18Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -643,9 +643,9 @@
         "latestInterview": "https://www.atptour.com/en/players/holger-rune/re44/overview"
       },
       "ranking": {
-        "current": 318,
+        "current": 321,
         "seasonDelta": -332,
-        "trend": "up"
+        "trend": "down"
       },
       "ytdPoints": 170,
       "seasonPoints": -750
@@ -1343,7 +1343,7 @@
         "latestInterview": "https://www.atptour.com/en/players/reilly-opelka/oe44/overview"
       },
       "ranking": {
-        "current": 277,
+        "current": 278,
         "seasonDelta": -175,
         "trend": "down"
       },
@@ -1663,7 +1663,7 @@
         "latestInterview": "https://www.atptour.com/en/players/roberto-bautista-agut/be30/overview"
       },
       "ranking": {
-        "current": 246,
+        "current": 249,
         "seasonDelta": -182,
         "trend": "down"
       },
@@ -1963,7 +1963,7 @@
         "latestInterview": "https://www.atptour.com/en/players/patrick-kypson/k0pk/overview"
       },
       "ranking": {
-        "current": 247,
+        "current": 250,
         "seasonDelta": 35,
         "trend": "down"
       },
@@ -2043,7 +2043,7 @@
         "latestInterview": "https://www.atptour.com/en/players/cristian-garin/ge44/overview"
       },
       "ranking": {
-        "current": 254,
+        "current": 261,
         "seasonDelta": -155,
         "trend": "down"
       },
