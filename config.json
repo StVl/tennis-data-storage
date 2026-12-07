@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T11:05:38Z",
+  "updatedAt": "2026-12-07T12:07:07Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2092,6 +2092,18 @@
     }
   ],
   "matches": [
+    {
+      "id": "cazaux_copenhagen_r1_2026",
+      "playerId": "cazaux",
+      "opponentId": "TBD",
+      "tournament": "Kjøbenhavn Open 2026",
+      "stage": "R1",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-08T10:00:00+01:00",
+      "isLive": false,
+      "liveScore": null,
+      "status": "upcoming"
+    },
     {
       "id": "misolic_monastir3_r1_2026",
       "playerId": "misolic",
@@ -26017,7 +26029,7 @@
     },
     {
       "playerId": "cazaux",
-      "nextMatchId": null,
+      "nextMatchId": "cazaux_copenhagen_r1_2026",
       "lastMatchIds": []
     },
     {
