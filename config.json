@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T07:26:18Z",
+  "updatedAt": "2026-12-07T08:13:34Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -26325,6 +26325,43 @@
       },
       "courtType": "indoor_hard",
       "players": [],
+      "status": "upcoming"
+    },
+    {
+      "tournament": "united_cup",
+      "name": "United Cup",
+      "dates": {
+        "start": "2027-01-01",
+        "end": "2027-01-10"
+      },
+      "courtType": "hard",
+      "players": [
+        "shelton",
+        "fritz",
+        "auger_aliassime",
+        "fils",
+        "lehecka",
+        "tsitsipas",
+        "hurkacz",
+        "rune",
+        "cobolli",
+        "darderi",
+        "jodar",
+        "shevchenko"
+      ],
+      "status": "upcoming"
+    },
+    {
+      "tournament": "brisbane",
+      "name": "Brisbane International presented by ANZ",
+      "dates": {
+        "start": "2027-01-03",
+        "end": "2027-01-10"
+      },
+      "courtType": "hard",
+      "players": [
+        "zverev"
+      ],
       "status": "upcoming"
     },
     {
