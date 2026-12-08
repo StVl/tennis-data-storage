@@ -13,18 +13,6 @@
       "status": "upcoming"
     },
     {
-      "id": "misolic_monastir3_r1_2026",
-      "playerId": "misolic",
-      "opponentId": "TBD",
-      "tournament": "Monastir 3 Challenger 2026",
-      "stage": "R1",
-      "surface": "outdoor_hard",
-      "startAt": "2026-12-08T14:15:00+01:00",
-      "isLive": false,
-      "liveScore": null,
-      "status": "upcoming"
-    },
-    {
       "id": "kartal_limoges_r1_2026",
       "playerId": "kartal",
       "opponentId": "TBD",

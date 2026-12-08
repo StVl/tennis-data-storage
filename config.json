@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T14:05:24Z",
+  "updatedAt": "2026-12-08T15:40:08Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2112,9 +2112,9 @@
       "stage": "R1",
       "surface": "outdoor_hard",
       "startAt": "2026-12-08T14:15:00+01:00",
-      "isLive": false,
-      "liveScore": null,
-      "status": "upcoming"
+      "status": "completed",
+      "result": "lost",
+      "score": "2-6, 3-6"
     },
     {
       "id": "cazaux_copenhagen_r1_2026",
@@ -26199,11 +26199,11 @@
     },
     {
       "playerId": "misolic",
-      "nextMatchId": "misolic_monastir3_r1_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
+        "misolic_monastir3_r1_2026",
         "misolic_soma_bay_final_2026",
-        "misolic_soma_bay_semifinal_2026",
-        "misolic_soma_bay_sf_2026"
+        "misolic_soma_bay_semifinal_2026"
       ]
     },
     {
