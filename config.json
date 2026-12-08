@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:02:27Z",
+  "updatedAt": "2026-12-08T14:05:24Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2093,13 +2093,13 @@
   ],
   "matches": [
     {
-      "id": "cazaux_copenhagen_r1_2026",
+      "id": "cazaux_copenhagen_r2_2026",
       "playerId": "cazaux",
       "opponentId": "TBD",
       "tournament": "Kjøbenhavn Open 2026",
-      "stage": "R1",
+      "stage": "R2",
       "surface": "indoor_hard",
-      "startAt": "2026-12-08T13:15:00+01:00",
+      "startAt": "2026-12-09T13:00:00+01:00",
       "isLive": false,
       "liveScore": null,
       "status": "upcoming"
@@ -2115,6 +2115,18 @@
       "isLive": false,
       "liveScore": null,
       "status": "upcoming"
+    },
+    {
+      "id": "cazaux_copenhagen_r1_2026",
+      "playerId": "cazaux",
+      "opponentId": "TBD",
+      "tournament": "Kjøbenhavn Open 2026",
+      "stage": "R1",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-08T13:15:00+01:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-2, 6-4"
     },
     {
       "id": "misolic_soma_bay_final_2026",
@@ -26029,8 +26041,10 @@
     },
     {
       "playerId": "cazaux",
-      "nextMatchId": "cazaux_copenhagen_r1_2026",
-      "lastMatchIds": []
+      "nextMatchId": "cazaux_copenhagen_r2_2026",
+      "lastMatchIds": [
+        "cazaux_copenhagen_r1_2026"
+      ]
     },
     {
       "playerId": "jm_cerundolo",

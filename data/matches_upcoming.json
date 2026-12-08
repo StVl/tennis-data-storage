@@ -1,13 +1,13 @@
 {
   "matches": [
     {
-      "id": "cazaux_copenhagen_r1_2026",
+      "id": "cazaux_copenhagen_r2_2026",
       "playerId": "cazaux",
       "opponentId": "TBD",
       "tournament": "Kjøbenhavn Open 2026",
-      "stage": "R1",
+      "stage": "R2",
       "surface": "indoor_hard",
-      "startAt": "2026-12-08T13:15:00+01:00",
+      "startAt": "2026-12-09T13:00:00+01:00",
       "isLive": false,
       "liveScore": null,
       "status": "upcoming"
