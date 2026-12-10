@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T07:03:34Z",
+  "updatedAt": "2026-12-10T08:02:52Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -26350,6 +26350,17 @@
         "end": "2026-12-13"
       },
       "courtType": "indoor_hard",
+      "players": [],
+      "status": "ongoing"
+    },
+    {
+      "tournament": "hong_kong",
+      "name": "Hong Kong Tennis Open",
+      "dates": {
+        "start": "2027-01-03",
+        "end": "2027-01-10"
+      },
+      "courtType": "hard",
       "players": [],
       "status": "upcoming"
     },
