@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:05:30Z",
+  "updatedAt": "2026-12-10T18:08:27Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2093,13 +2093,13 @@
   ],
   "matches": [
     {
-      "id": "cazaux_copenhagen_r2_2026",
+      "id": "cazaux_copenhagen_qf_2026",
       "playerId": "cazaux",
       "opponentId": "TBD",
       "tournament": "Kjøbenhavn Open 2026",
-      "stage": "R2",
+      "stage": "QF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-10T14:00:00+01:00",
+      "startAt": "2026-12-11T10:00:00+01:00",
       "isLive": false,
       "liveScore": null,
       "status": "upcoming"
@@ -2115,6 +2115,18 @@
       "status": "completed",
       "result": "lost",
       "score": "2-6, 3-6"
+    },
+    {
+      "id": "cazaux_copenhagen_r2_2026",
+      "playerId": "cazaux",
+      "opponentId": "TBD",
+      "tournament": "Kjøbenhavn Open 2026",
+      "stage": "R2",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-10T14:00:00+01:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-0, 6-0"
     },
     {
       "id": "cazaux_copenhagen_r1_2026",
@@ -26041,8 +26053,9 @@
     },
     {
       "playerId": "cazaux",
-      "nextMatchId": "cazaux_copenhagen_r2_2026",
+      "nextMatchId": "cazaux_copenhagen_qf_2026",
       "lastMatchIds": [
+        "cazaux_copenhagen_r2_2026",
         "cazaux_copenhagen_r1_2026"
       ]
     },

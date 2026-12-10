@@ -13,6 +13,18 @@
       "score": "2-6, 3-6"
     },
     {
+      "id": "cazaux_copenhagen_r2_2026",
+      "playerId": "cazaux",
+      "opponentId": "TBD",
+      "tournament": "Kjøbenhavn Open 2026",
+      "stage": "R2",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-10T14:00:00+01:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-0, 6-0"
+    },
+    {
       "id": "cazaux_copenhagen_r1_2026",
       "playerId": "cazaux",
       "opponentId": "TBD",
