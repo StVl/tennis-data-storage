@@ -1,16 +1,3 @@
 {
-  "matches": [
-    {
-      "id": "kartal_limoges_r1_2026",
-      "playerId": "kartal",
-      "opponentId": "TBD",
-      "tournament": "Open BLS de Limoges 2026",
-      "stage": "R1",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-14T12:00:00+01:00",
-      "isLive": false,
-      "liveScore": null,
-      "status": "upcoming"
-    }
-  ]
+  "matches": []
 }
