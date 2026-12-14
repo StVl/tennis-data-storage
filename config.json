@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T09:03:39Z",
+  "updatedAt": "2026-12-14T10:10:40Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2092,6 +2092,342 @@
     }
   ],
   "matches": [
+    {
+      "id": "shevchenko_united_cup_RR1_2027",
+      "playerId": "shevchenko",
+      "opponentId": "TBD",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-01T11:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "hurkacz_united_cup_RR1_2027",
+      "playerId": "hurkacz",
+      "opponentId": "TBD",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-01T18:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "cobolli_united_cup_RR1_2027",
+      "playerId": "cobolli",
+      "opponentId": "rune",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-02T11:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "rune_united_cup_RR1_2027",
+      "playerId": "rune",
+      "opponentId": "cobolli",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-02T11:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "fils_united_cup_RR1_2027",
+      "playerId": "fils",
+      "opponentId": "TBD",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-02T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "shelton_united_cup_RR1_2027",
+      "playerId": "shelton",
+      "opponentId": "shevchenko",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-02T18:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "shevchenko_united_cup_RR2_2027",
+      "playerId": "shevchenko",
+      "opponentId": "shelton",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-02T18:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "lehecka_united_cup_RR1_2027",
+      "playerId": "lehecka",
+      "opponentId": "tsitsipas",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-02T19:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "tsitsipas_united_cup_RR1_2027",
+      "playerId": "tsitsipas",
+      "opponentId": "lehecka",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-02T19:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "hanfmann_united_cup_RR1_2027",
+      "playerId": "hanfmann",
+      "opponentId": "TBD",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-03T11:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "blockx_united_cup_RR1_2027",
+      "playerId": "blockx",
+      "opponentId": "etcheverry",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-03T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "etcheverry_united_cup_RR1_2027",
+      "playerId": "etcheverry",
+      "opponentId": "blockx",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-03T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "auger_aliassime_united_cup_RR1_2027",
+      "playerId": "auger_aliassime",
+      "opponentId": "cobolli",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-03T18:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "cobolli_united_cup_RR2_2027",
+      "playerId": "cobolli",
+      "opponentId": "auger_aliassime",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-03T18:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "hurkacz_united_cup_RR2_2027",
+      "playerId": "hurkacz",
+      "opponentId": "hanfmann",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-04T11:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "hanfmann_united_cup_RR2_2027",
+      "playerId": "hanfmann",
+      "opponentId": "hurkacz",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-04T11:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "lehecka_united_cup_RR2_2027",
+      "playerId": "lehecka",
+      "opponentId": "marozsan",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-04T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "marozsan_united_cup_RR1_2027",
+      "playerId": "marozsan",
+      "opponentId": "lehecka",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-04T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "shelton_united_cup_RR2_2027",
+      "playerId": "shelton",
+      "opponentId": "TBD",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-04T18:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "jodar_united_cup_RR1_2027",
+      "playerId": "jodar",
+      "opponentId": "etcheverry",
+      "tournament": "United Cup 2027",
+      "stage": "RR1",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-04T19:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "etcheverry_united_cup_RR2_2027",
+      "playerId": "etcheverry",
+      "opponentId": "jodar",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-04T19:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "auger_aliassime_united_cup_RR2_2027",
+      "playerId": "auger_aliassime",
+      "opponentId": "rune",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-05T11:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "rune_united_cup_RR2_2027",
+      "playerId": "rune",
+      "opponentId": "auger_aliassime",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "indoor_hard",
+      "startAt": "2027-01-05T11:30:00+08:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "tsitsipas_united_cup_RR2_2027",
+      "playerId": "tsitsipas",
+      "opponentId": "marozsan",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-05T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "marozsan_united_cup_RR2_2027",
+      "playerId": "marozsan",
+      "opponentId": "tsitsipas",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-05T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "fils_united_cup_RR2_2027",
+      "playerId": "fils",
+      "opponentId": "TBD",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-05T19:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "blockx_united_cup_RR2_2027",
+      "playerId": "blockx",
+      "opponentId": "jodar",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-06T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "jodar_united_cup_RR2_2027",
+      "playerId": "jodar",
+      "opponentId": "blockx",
+      "tournament": "United Cup 2027",
+      "stage": "RR2",
+      "surface": "outdoor_hard",
+      "startAt": "2027-01-06T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
     {
       "id": "cazaux_copenhagen_f_2026",
       "playerId": "cazaux",
@@ -25507,7 +25843,7 @@
     },
     {
       "playerId": "auger_aliassime",
-      "nextMatchId": null,
+      "nextMatchId": "auger_aliassime_united_cup_RR1_2027",
       "lastMatchIds": [
         "auger_aliassime_davis_cup_qf_2026",
         "auger_aliassime_shanghai_r16_2026",
@@ -25516,7 +25852,7 @@
     },
     {
       "playerId": "shelton",
-      "nextMatchId": null,
+      "nextMatchId": "shelton_united_cup_RR1_2027",
       "lastMatchIds": [
         "shelton_atpfinals_sf_2026",
         "shelton_atpfinals_rr3_2026",
@@ -25561,7 +25897,7 @@
     },
     {
       "playerId": "cobolli",
-      "nextMatchId": null,
+      "nextMatchId": "cobolli_united_cup_RR1_2027",
       "lastMatchIds": [
         "cobolli_davis_cup_f_2026",
         "cobolli_davis_cup_sf_2026",
@@ -25570,7 +25906,7 @@
     },
     {
       "playerId": "lehecka",
-      "nextMatchId": null,
+      "nextMatchId": "lehecka_united_cup_RR1_2027",
       "lastMatchIds": [
         "lehecka_davis_cup_sf_2026",
         "lehecka_davis_cup_qf_2026",
@@ -25597,7 +25933,7 @@
     },
     {
       "playerId": "fils",
-      "nextMatchId": null,
+      "nextMatchId": "fils_united_cup_RR1_2027",
       "lastMatchIds": [
         "fils_atpfinals_rr3_2026",
         "fils_atpfinals_rr2_2026",
@@ -25723,7 +26059,7 @@
     },
     {
       "playerId": "etcheverry",
-      "nextMatchId": null,
+      "nextMatchId": "etcheverry_united_cup_RR1_2027",
       "lastMatchIds": [
         "etcheverry_stockholm_r16_2026",
         "etcheverry_stockholm_r32_2026",
@@ -25732,7 +26068,7 @@
     },
     {
       "playerId": "rune",
-      "nextMatchId": null,
+      "nextMatchId": "rune_united_cup_RR1_2027",
       "lastMatchIds": [
         "rune_stockholm_qf_2026",
         "rune_stockholm_r16_2026",
@@ -25872,7 +26208,7 @@
     },
     {
       "playerId": "blockx",
-      "nextMatchId": null,
+      "nextMatchId": "blockx_united_cup_RR1_2027",
       "lastMatchIds": [
         "blockx_shanghai_r2_2026",
         "blockx_japanopen_r32_2026",
@@ -25890,7 +26226,7 @@
     },
     {
       "playerId": "marozsan",
-      "nextMatchId": null,
+      "nextMatchId": "marozsan_united_cup_RR1_2027",
       "lastMatchIds": [
         "marozsan_almaty_r16_2026",
         "marozsan_almaty_r32_2026",
@@ -25908,7 +26244,7 @@
     },
     {
       "playerId": "tsitsipas",
-      "nextMatchId": null,
+      "nextMatchId": "tsitsipas_united_cup_RR1_2027",
       "lastMatchIds": [
         "tsitsipas_almaty_sf_2026",
         "tsitsipas_almaty_qf_2026",
@@ -26016,7 +26352,7 @@
     },
     {
       "playerId": "hanfmann",
-      "nextMatchId": null,
+      "nextMatchId": "hanfmann_united_cup_RR1_2027",
       "lastMatchIds": [
         "hanfmann_stockholm_r32_2026",
         "hanfmann_paris_r2_2026",
@@ -26113,7 +26449,7 @@
     },
     {
       "playerId": "hurkacz",
-      "nextMatchId": null,
+      "nextMatchId": "hurkacz_united_cup_RR1_2027",
       "lastMatchIds": [
         "hurkacz_paris_r1_2026",
         "hurkacz_basel_r16_2026",
@@ -26149,7 +26485,7 @@
     },
     {
       "playerId": "shevchenko",
-      "nextMatchId": null,
+      "nextMatchId": "shevchenko_united_cup_RR1_2027",
       "lastMatchIds": [
         "shevchenko_stockholm_qf_2026",
         "shevchenko_stockholm_r16_2026",
@@ -26264,7 +26600,7 @@
     },
     {
       "playerId": "jodar",
-      "nextMatchId": null,
+      "nextMatchId": "jodar_united_cup_RR1_2027",
       "lastMatchIds": [
         "jodar_davis_cup_f_2026",
         "jodar_davis_cup_sf_2026",
