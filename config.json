@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:07:31Z",
+  "updatedAt": "2026-12-14T07:05:04Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2093,6 +2093,30 @@
   ],
   "matches": [
     {
+      "id": "cazaux_copenhagen_f_2026",
+      "playerId": "cazaux",
+      "opponentId": "TBD",
+      "tournament": "Kjøbenhavn Open 2026",
+      "stage": "F",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-13T14:00:00+01:00",
+      "status": "completed",
+      "result": "won",
+      "score": "5-7, 7-6(4), 6-3"
+    },
+    {
+      "id": "cazaux_copenhagen_sf_2026",
+      "playerId": "cazaux",
+      "opponentId": "TBD",
+      "tournament": "Kjøbenhavn Open 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-12T14:00:00+01:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-2, 6-4"
+    },
+    {
       "id": "cazaux_copenhagen_qf_2026",
       "playerId": "cazaux",
       "opponentId": "TBD",
@@ -2100,9 +2124,9 @@
       "stage": "QF",
       "surface": "indoor_hard",
       "startAt": "2026-12-11T17:00:00+01:00",
-      "isLive": false,
-      "liveScore": null,
-      "status": "upcoming"
+      "status": "completed",
+      "result": "won",
+      "score": "6-1, 6-4"
     },
     {
       "id": "misolic_monastir3_r1_2026",
@@ -26053,10 +26077,11 @@
     },
     {
       "playerId": "cazaux",
-      "nextMatchId": "cazaux_copenhagen_qf_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
-        "cazaux_copenhagen_r2_2026",
-        "cazaux_copenhagen_r1_2026"
+        "cazaux_copenhagen_f_2026",
+        "cazaux_copenhagen_sf_2026",
+        "cazaux_copenhagen_qf_2026"
       ]
     },
     {
