@@ -1078,9 +1078,9 @@
     {
       "playerId": "bucsa",
       "tour": "wta",
-      "current": 44,
+      "current": 47,
       "trend": "down",
-      "ytdPoints": 1176
+      "ytdPoints": 1137
     },
     {
       "playerId": "wang",
@@ -1099,7 +1099,7 @@
     {
       "playerId": "birrell",
       "tour": "wta",
-      "current": 47,
+      "current": 46,
       "trend": "down",
       "ytdPoints": 1137
     },
@@ -1120,7 +1120,7 @@
     {
       "playerId": "baptiste",
       "tour": "wta",
-      "current": 45,
+      "current": 44,
       "trend": "stable",
       "ytdPoints": 1153
     },
@@ -1148,8 +1148,8 @@
     {
       "playerId": "kartal",
       "tour": "wta",
-      "current": 50,
-      "trend": "up",
+      "current": 51,
+      "trend": "stable",
       "ytdPoints": 1124
     },
     {
@@ -1162,7 +1162,7 @@
     {
       "playerId": "frech",
       "tour": "wta",
-      "current": 51,
+      "current": 50,
       "trend": "stable",
       "ytdPoints": 1110
     }
