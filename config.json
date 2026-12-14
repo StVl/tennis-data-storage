@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T08:02:51Z",
+  "updatedAt": "2026-12-14T08:06:49Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -26381,28 +26381,6 @@
   ],
   "tournaments": [
     {
-      "tournament": "next_gen_atp_finals",
-      "name": "Next Gen ATP Finals",
-      "dates": {
-        "start": "2026-12-09",
-        "end": "2026-12-13"
-      },
-      "courtType": "indoor_hard",
-      "players": [],
-      "status": "ongoing"
-    },
-    {
-      "tournament": "hong_kong",
-      "name": "Hong Kong Tennis Open",
-      "dates": {
-        "start": "2027-01-03",
-        "end": "2027-01-10"
-      },
-      "courtType": "hard",
-      "players": [],
-      "status": "upcoming"
-    },
-    {
       "tournament": "united_cup",
       "name": "United Cup",
       "dates": {
@@ -26427,6 +26405,34 @@
       "status": "upcoming"
     },
     {
+      "tournament": "hong_kong",
+      "name": "Hong Kong Tennis Open",
+      "dates": {
+        "start": "2027-01-03",
+        "end": "2027-01-10"
+      },
+      "courtType": "hard",
+      "players": [
+        "bublik",
+        "musetti",
+        "ruud",
+        "berrettini",
+        "rublev",
+        "khachanov",
+        "vacherot",
+        "michelsen",
+        "van_de_zandschulp",
+        "korda",
+        "bergs",
+        "griekspoor",
+        "bellucci",
+        "kecmanovic",
+        "munar",
+        "kopriva"
+      ],
+      "status": "upcoming"
+    },
+    {
       "tournament": "brisbane",
       "name": "Brisbane International presented by ANZ",
       "dates": {
@@ -26435,9 +26441,65 @@
       },
       "courtType": "hard",
       "players": [
-        "zverev"
+        "zverev",
+        "medvedev",
+        "fritz",
+        "de_minaur",
+        "nakashima",
+        "tien",
+        "buse",
+        "humbert",
+        "borges",
+        "halys",
+        "fonseca",
+        "tirante",
+        "shapovalov",
+        "norrie",
+        "baez",
+        "collignon",
+        "rinderknech",
+        "machac",
+        "mannarino"
       ],
       "status": "upcoming"
+    },
+    {
+      "tournament": "asb_classic",
+      "name": "ASB Classic",
+      "dates": {
+        "start": "2027-01-11",
+        "end": "2027-01-16"
+      },
+      "courtType": "hard",
+      "players": [
+        "mensik",
+        "paul"
+      ],
+      "status": "upcoming"
+    },
+    {
+      "tournament": "adelaide",
+      "name": "Adelaide International",
+      "dates": {
+        "start": "2027-01-11",
+        "end": "2027-01-16"
+      },
+      "courtType": "hard",
+      "players": [
+        "davidovich_fokina"
+      ],
+      "status": "upcoming"
+    },
+    {
+      "tournament": "next_gen_atp_finals",
+      "name": "Next Gen ATP Finals",
+      "dates": {
+        "start": "2026-12-09",
+        "end": "2026-12-13"
+      },
+      "courtType": "indoor_hard",
+      "status": "completed",
+      "players": []
     },
     {
       "tournament": "atp_finals",

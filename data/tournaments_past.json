@@ -1,6 +1,17 @@
 {
   "tournaments": [
     {
+      "tournament": "next_gen_atp_finals",
+      "name": "Next Gen ATP Finals",
+      "dates": {
+        "start": "2026-12-09",
+        "end": "2026-12-13"
+      },
+      "courtType": "indoor_hard",
+      "status": "completed",
+      "players": []
+    },
+    {
       "tournament": "atp_finals",
       "name": "Nitto ATP Finals",
       "dates": {
