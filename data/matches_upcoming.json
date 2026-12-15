@@ -9,8 +9,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-15T17:45:00+01:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "1-4"
     },
     {
       "id": "vekic_united_cup_RR1_2027",
