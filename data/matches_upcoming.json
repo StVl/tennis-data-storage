@@ -587,6 +587,78 @@
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
+    },
+    {
+      "id": "swiatek_the_six_qf_2026",
+      "playerId": "swiatek",
+      "opponentId": "paolini",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-25T18:00:00+09:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "paolini_the_six_qf_2026",
+      "playerId": "paolini",
+      "opponentId": "swiatek",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-25T18:00:00+09:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "andreeva_the_six_qf_2026",
+      "playerId": "andreeva",
+      "opponentId": "osaka",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-25T20:30:00+09:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "osaka_the_six_qf_2026",
+      "playerId": "osaka",
+      "opponentId": "andreeva",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-25T20:30:00+09:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "rybakina_the_six_sf_2026",
+      "playerId": "rybakina",
+      "opponentId": "TBD",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-26T18:00:00+09:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "sabalenka_the_six_sf_2026",
+      "playerId": "sabalenka",
+      "opponentId": "TBD",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-26T20:30:00+09:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
     }
   ]
 }
