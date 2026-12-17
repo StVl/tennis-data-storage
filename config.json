@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:05:26Z",
+  "updatedAt": "2026-12-17T08:10:00Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -26726,7 +26726,6 @@
       "courtType": "hard",
       "players": [
         "shelton",
-        "fritz",
         "auger_aliassime",
         "fils",
         "lehecka",
@@ -26734,9 +26733,12 @@
         "hurkacz",
         "rune",
         "cobolli",
-        "darderi",
         "jodar",
-        "shevchenko"
+        "shevchenko",
+        "blockx",
+        "etcheverry",
+        "marozsan",
+        "hanfmann"
       ],
       "status": "upcoming"
     },
@@ -26800,6 +26802,80 @@
       "status": "upcoming"
     },
     {
+      "tournament": "australian_open",
+      "name": "Australian Open",
+      "dates": {
+        "start": "2027-01-10",
+        "end": "2027-01-31"
+      },
+      "courtType": "hard",
+      "players": [
+        "sinner",
+        "alcaraz",
+        "zverev",
+        "djokovic",
+        "medvedev",
+        "shelton",
+        "fritz",
+        "de_minaur",
+        "fils",
+        "auger_aliassime",
+        "tsitsipas",
+        "rublev",
+        "rune",
+        "mensik",
+        "draper",
+        "berrettini",
+        "cobolli",
+        "darderi",
+        "f_cerundolo",
+        "musetti",
+        "khachanov",
+        "ruud",
+        "nakashima",
+        "paul",
+        "norrie",
+        "humbert",
+        "dimitrov",
+        "tabilo",
+        "machac",
+        "korda",
+        "baez",
+        "borges",
+        "shapovalov",
+        "tien",
+        "fonseca",
+        "bublik",
+        "bergs",
+        "griekspoor",
+        "bellucci",
+        "kecmanovic",
+        "rinderknech",
+        "mannarino",
+        "michelsen",
+        "lehecka",
+        "hurkacz",
+        "buse",
+        "halys",
+        "tirante",
+        "blockx",
+        "etcheverry",
+        "marozsan",
+        "hanfmann",
+        "jodar",
+        "shevchenko",
+        "davidovich_fokina",
+        "vacherot",
+        "van_de_zandschulp",
+        "munar",
+        "kopriva",
+        "collignon",
+        "tiafoe",
+        "mpetshi_perricard"
+      ],
+      "status": "upcoming"
+    },
+    {
       "tournament": "asb_classic",
       "name": "ASB Classic",
       "dates": {
@@ -26809,7 +26885,13 @@
       "courtType": "hard",
       "players": [
         "mensik",
-        "paul"
+        "paul",
+        "nakashima",
+        "darderi",
+        "tabilo",
+        "tirante",
+        "navone",
+        "norrie"
       ],
       "status": "upcoming"
     },
@@ -26822,7 +26904,12 @@
       },
       "courtType": "hard",
       "players": [
-        "davidovich_fokina"
+        "djokovic",
+        "davidovich_fokina",
+        "f_cerundolo",
+        "khachanov",
+        "vacherot",
+        "etcheverry"
       ],
       "status": "upcoming"
     },
