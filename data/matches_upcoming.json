@@ -613,9 +613,9 @@
       "liveScore": null
     },
     {
-      "id": "tien_six_kings_slam_qf_2026",
-      "playerId": "tien",
-      "opponentId": "de_minaur",
+      "id": "de_minaur_six_kings_slam_qf_2026",
+      "playerId": "de_minaur",
+      "opponentId": "medvedev",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -625,9 +625,9 @@
       "liveScore": null
     },
     {
-      "id": "de_minaur_six_kings_slam_qf_2026",
-      "playerId": "de_minaur",
-      "opponentId": "tien",
+      "id": "medvedev_six_kings_slam_qf_2026",
+      "playerId": "medvedev",
+      "opponentId": "de_minaur",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:04:00Z",
+  "updatedAt": "2026-12-18T15:14:46Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2453,9 +2453,9 @@
       "liveScore": null
     },
     {
-      "id": "tien_six_kings_slam_qf_2026",
-      "playerId": "tien",
-      "opponentId": "de_minaur",
+      "id": "de_minaur_six_kings_slam_qf_2026",
+      "playerId": "de_minaur",
+      "opponentId": "medvedev",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -2465,9 +2465,9 @@
       "liveScore": null
     },
     {
-      "id": "de_minaur_six_kings_slam_qf_2026",
-      "playerId": "de_minaur",
-      "opponentId": "tien",
+      "id": "medvedev_six_kings_slam_qf_2026",
+      "playerId": "medvedev",
+      "opponentId": "de_minaur",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -25951,7 +25951,7 @@
     },
     {
       "playerId": "medvedev",
-      "nextMatchId": null,
+      "nextMatchId": "medvedev_six_kings_slam_qf_2026",
       "lastMatchIds": [
         "medvedev_atpfinals_sf_2026",
         "medvedev_atpfinals_rr3_2026",
@@ -26050,7 +26050,7 @@
     },
     {
       "playerId": "tien",
-      "nextMatchId": "tien_six_kings_slam_qf_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
         "tien_paris_r2_2026",
         "tien_paris_r1_2026",
