@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T07:02:34Z",
+  "updatedAt": "2026-12-18T07:05:39Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -543,7 +543,7 @@
         "latestInterview": "https://www.atptour.com/en/players/jack-draper/d0e4/overview"
       },
       "ranking": {
-        "current": 158,
+        "current": 159,
         "seasonDelta": -136,
         "trend": "down"
       },
@@ -643,7 +643,7 @@
         "latestInterview": "https://www.atptour.com/en/players/holger-rune/re44/overview"
       },
       "ranking": {
-        "current": 321,
+        "current": 323,
         "seasonDelta": -332,
         "trend": "down"
       },
@@ -763,7 +763,7 @@
         "latestInterview": "https://www.atptour.com/en/players/gabriel-diallo/d0gs/overview"
       },
       "ranking": {
-        "current": 164,
+        "current": 165,
         "seasonDelta": -97,
         "trend": "stable"
       },
@@ -1343,7 +1343,7 @@
         "latestInterview": "https://www.atptour.com/en/players/reilly-opelka/oe44/overview"
       },
       "ranking": {
-        "current": 278,
+        "current": 279,
         "seasonDelta": -175,
         "trend": "down"
       },
@@ -1643,7 +1643,7 @@
         "latestInterview": "https://www.atptour.com/en/players/eliot-spizzirri/s0el/overview"
       },
       "ranking": {
-        "current": 255,
+        "current": 266,
         "seasonDelta": -21,
         "trend": "down"
       },
@@ -1663,7 +1663,7 @@
         "latestInterview": "https://www.atptour.com/en/players/roberto-bautista-agut/be30/overview"
       },
       "ranking": {
-        "current": 249,
+        "current": 252,
         "seasonDelta": -182,
         "trend": "down"
       },
@@ -1923,7 +1923,7 @@
         "latestInterview": "https://www.atptour.com/en/players/alexandre-muller/m0am/overview"
       },
       "ranking": {
-        "current": 157,
+        "current": 158,
         "seasonDelta": -62,
         "trend": "down"
       },
@@ -1963,7 +1963,7 @@
         "latestInterview": "https://www.atptour.com/en/players/patrick-kypson/k0pk/overview"
       },
       "ranking": {
-        "current": 250,
+        "current": 253,
         "seasonDelta": 35,
         "trend": "down"
       },
@@ -2003,7 +2003,7 @@
         "latestInterview": "https://www.atptour.com/en/players/stan-wawrinka/w344/overview"
       },
       "ranking": {
-        "current": 162,
+        "current": 163,
         "seasonDelta": -35,
         "trend": "down"
       },
@@ -2043,7 +2043,7 @@
         "latestInterview": "https://www.atptour.com/en/players/cristian-garin/ge44/overview"
       },
       "ranking": {
-        "current": 261,
+        "current": 265,
         "seasonDelta": -155,
         "trend": "down"
       },
@@ -2063,7 +2063,7 @@
         "latestInterview": "https://www.atptour.com/en/players/clement-tabur/overview"
       },
       "ranking": {
-        "current": 182,
+        "current": 183,
         "seasonDelta": 65,
         "trend": "up"
       },

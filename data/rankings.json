@@ -194,7 +194,7 @@
     },
     {
       "playerId": "draper",
-      "current": 158,
+      "current": 159,
       "seasonDelta": -136,
       "trend": "down",
       "ytdPoints": 360,
@@ -234,7 +234,7 @@
     },
     {
       "playerId": "rune",
-      "current": 321,
+      "current": 323,
       "seasonDelta": -332,
       "trend": "down",
       "ytdPoints": 170,
@@ -282,7 +282,7 @@
     },
     {
       "playerId": "diallo",
-      "current": 164,
+      "current": 165,
       "seasonDelta": -97,
       "trend": "stable",
       "ytdPoints": 339,
@@ -514,7 +514,7 @@
     },
     {
       "playerId": "opelka",
-      "current": 278,
+      "current": 279,
       "seasonDelta": -175,
       "trend": "down",
       "ytdPoints": 200,
@@ -634,7 +634,7 @@
     },
     {
       "playerId": "spizzirri",
-      "current": 255,
+      "current": 266,
       "seasonDelta": -21,
       "trend": "down",
       "ytdPoints": 223,
@@ -642,7 +642,7 @@
     },
     {
       "playerId": "bautista_agut",
-      "current": 249,
+      "current": 252,
       "seasonDelta": -182,
       "trend": "down",
       "ytdPoints": 233,
@@ -746,7 +746,7 @@
     },
     {
       "playerId": "muller",
-      "current": 157,
+      "current": 158,
       "seasonDelta": -62,
       "trend": "down",
       "ytdPoints": 361,
@@ -762,7 +762,7 @@
     },
     {
       "playerId": "kypson",
-      "current": 250,
+      "current": 253,
       "seasonDelta": 35,
       "trend": "down",
       "ytdPoints": 233,
@@ -778,7 +778,7 @@
     },
     {
       "playerId": "wawrinka",
-      "current": 162,
+      "current": 163,
       "seasonDelta": -35,
       "trend": "down",
       "ytdPoints": 343,
@@ -794,7 +794,7 @@
     },
     {
       "playerId": "garin",
-      "current": 261,
+      "current": 265,
       "seasonDelta": -155,
       "trend": "down",
       "ytdPoints": 224,
@@ -802,7 +802,7 @@
     },
     {
       "playerId": "tabur",
-      "current": 182,
+      "current": 183,
       "seasonDelta": 65,
       "trend": "up",
       "ytdPoints": 308,
