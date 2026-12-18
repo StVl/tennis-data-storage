@@ -589,6 +589,78 @@
       "liveScore": null
     },
     {
+      "id": "zverev_six_kings_slam_qf_2026",
+      "playerId": "zverev",
+      "opponentId": "fritz",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "fritz_six_kings_slam_qf_2026",
+      "playerId": "fritz",
+      "opponentId": "zverev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "tien_six_kings_slam_qf_2026",
+      "playerId": "tien",
+      "opponentId": "de_minaur",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T21:00:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "de_minaur_six_kings_slam_qf_2026",
+      "playerId": "de_minaur",
+      "opponentId": "tien",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T21:00:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "alcaraz_six_kings_slam_sf_2026",
+      "playerId": "alcaraz",
+      "opponentId": "TBD",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "djokovic_six_kings_slam_sf_2026",
+      "playerId": "djokovic",
+      "opponentId": "TBD",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T21:00:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
       "id": "swiatek_the_six_qf_2026",
       "playerId": "swiatek",
       "opponentId": "paolini",

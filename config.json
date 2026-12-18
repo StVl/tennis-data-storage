@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T13:02:42Z",
+  "updatedAt": "2026-12-18T14:04:00Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2424,6 +2424,78 @@
       "stage": "RR2",
       "surface": "outdoor_hard",
       "startAt": "2027-01-06T12:00:00+11:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "zverev_six_kings_slam_qf_2026",
+      "playerId": "zverev",
+      "opponentId": "fritz",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "fritz_six_kings_slam_qf_2026",
+      "playerId": "fritz",
+      "opponentId": "zverev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "tien_six_kings_slam_qf_2026",
+      "playerId": "tien",
+      "opponentId": "de_minaur",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T21:00:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "de_minaur_six_kings_slam_qf_2026",
+      "playerId": "de_minaur",
+      "opponentId": "tien",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T21:00:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "alcaraz_six_kings_slam_sf_2026",
+      "playerId": "alcaraz",
+      "opponentId": "TBD",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "djokovic_six_kings_slam_sf_2026",
+      "playerId": "djokovic",
+      "opponentId": "TBD",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T21:00:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -25816,7 +25888,7 @@
     },
     {
       "playerId": "alcaraz",
-      "nextMatchId": null,
+      "nextMatchId": "alcaraz_six_kings_slam_sf_2026",
       "lastMatchIds": [
         "alcaraz_davis_cup_f_2026",
         "alcaraz_davis_cup_sf_2026",
@@ -25825,7 +25897,7 @@
     },
     {
       "playerId": "zverev",
-      "nextMatchId": null,
+      "nextMatchId": "zverev_six_kings_slam_qf_2026",
       "lastMatchIds": [
         "zverev_davis_cup_qf_2026",
         "zverev_atpfinals_f_2026",
@@ -25834,7 +25906,7 @@
     },
     {
       "playerId": "djokovic",
-      "nextMatchId": null,
+      "nextMatchId": "djokovic_six_kings_slam_sf_2026",
       "lastMatchIds": [
         "djokovic_paris_r2_2026",
         "djokovic_paris_r1_2026",
@@ -25861,7 +25933,7 @@
     },
     {
       "playerId": "fritz",
-      "nextMatchId": null,
+      "nextMatchId": "fritz_six_kings_slam_qf_2026",
       "lastMatchIds": [
         "fritz_stockholm_f_2026",
         "fritz_stockholm_sf_2026",
@@ -25870,7 +25942,7 @@
     },
     {
       "playerId": "de_minaur",
-      "nextMatchId": null,
+      "nextMatchId": "de_minaur_six_kings_slam_qf_2026",
       "lastMatchIds": [
         "de_minaur_paris_r2_2026",
         "de_minaur_vienna_f_2026",
@@ -25978,7 +26050,7 @@
     },
     {
       "playerId": "tien",
-      "nextMatchId": null,
+      "nextMatchId": "tien_six_kings_slam_qf_2026",
       "lastMatchIds": [
         "tien_paris_r2_2026",
         "tien_paris_r1_2026",
