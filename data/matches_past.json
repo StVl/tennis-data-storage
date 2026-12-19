@@ -1,6 +1,18 @@
 {
   "matches": [
     {
+      "id": "alexandrova_limoges_sf_2026",
+      "playerId": "alexandrova",
+      "opponentId": "TBD",
+      "tournament": "Open BLS de Limoges 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-19T16:30:00+01:00",
+      "status": "completed",
+      "result": "won",
+      "score": "7-6, 5-3"
+    },
+    {
       "id": "alexandrova_limoges_qf_2026",
       "playerId": "alexandrova",
       "opponentId": "TBD",
