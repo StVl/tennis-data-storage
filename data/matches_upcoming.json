@@ -579,7 +579,7 @@
     {
       "id": "zverev_six_kings_slam_qf_2026",
       "playerId": "zverev",
-      "opponentId": "fritz",
+      "opponentId": "TBD",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -589,21 +589,9 @@
       "liveScore": null
     },
     {
-      "id": "fritz_six_kings_slam_qf_2026",
-      "playerId": "fritz",
-      "opponentId": "zverev",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "QF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "de_minaur_six_kings_slam_qf_2026",
-      "playerId": "de_minaur",
-      "opponentId": "medvedev",
+      "id": "medvedev_six_kings_slam_qf_2026",
+      "playerId": "medvedev",
+      "opponentId": "musetti",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -613,9 +601,9 @@
       "liveScore": null
     },
     {
-      "id": "medvedev_six_kings_slam_qf_2026",
-      "playerId": "medvedev",
-      "opponentId": "de_minaur",
+      "id": "musetti_six_kings_slam_qf_2026",
+      "playerId": "musetti",
+      "opponentId": "medvedev",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -651,19 +639,7 @@
     {
       "id": "swiatek_the_six_qf_2026",
       "playerId": "swiatek",
-      "opponentId": "paolini",
-      "tournament": "NAVER x Hyundai Card THE SIX 2026",
-      "stage": "QF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-25T18:00:00+09:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "paolini_the_six_qf_2026",
-      "playerId": "paolini",
-      "opponentId": "swiatek",
+      "opponentId": "andreeva",
       "tournament": "NAVER x Hyundai Card THE SIX 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -675,7 +651,19 @@
     {
       "id": "andreeva_the_six_qf_2026",
       "playerId": "andreeva",
-      "opponentId": "osaka",
+      "opponentId": "swiatek",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-25T18:00:00+09:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "osaka_the_six_qf_2026",
+      "playerId": "osaka",
+      "opponentId": "paolini",
       "tournament": "NAVER x Hyundai Card THE SIX 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -685,9 +673,9 @@
       "liveScore": null
     },
     {
-      "id": "osaka_the_six_qf_2026",
-      "playerId": "osaka",
-      "opponentId": "andreeva",
+      "id": "paolini_the_six_qf_2026",
+      "playerId": "paolini",
+      "opponentId": "osaka",
       "tournament": "NAVER x Hyundai Card THE SIX 2026",
       "stage": "QF",
       "surface": "indoor_hard",
