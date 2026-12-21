@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T20:05:07Z",
+  "updatedAt": "2026-12-21T21:07:30Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2431,19 +2431,7 @@
     {
       "id": "zverev_six_kings_slam_qf_2026",
       "playerId": "zverev",
-      "opponentId": "fritz",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "QF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "fritz_six_kings_slam_qf_2026",
-      "playerId": "fritz",
-      "opponentId": "zverev",
+      "opponentId": "TBD",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -2496,6 +2484,30 @@
       "stage": "SF",
       "surface": "indoor_hard",
       "startAt": "2026-12-28T21:00:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "alcaraz_six_kings_slam_f_2026",
+      "playerId": "alcaraz",
+      "opponentId": "TBD",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "F",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-30T21:00:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "djokovic_six_kings_slam_f_2026",
+      "playerId": "djokovic",
+      "opponentId": "TBD",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "F",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-30T21:00:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -25933,7 +25945,7 @@
     },
     {
       "playerId": "fritz",
-      "nextMatchId": "fritz_six_kings_slam_qf_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
         "fritz_stockholm_f_2026",
         "fritz_stockholm_sf_2026",
