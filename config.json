@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T13:02:25Z",
+  "updatedAt": "2026-12-21T14:04:50Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2435,7 +2435,7 @@
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
+      "startAt": "2026-12-27T20:30:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -2447,7 +2447,7 @@
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
+      "startAt": "2026-12-27T20:30:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -2459,7 +2459,7 @@
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-27T21:00:00+03:00",
+      "startAt": "2026-12-27T19:30:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -2471,7 +2471,7 @@
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-27T21:00:00+03:00",
+      "startAt": "2026-12-27T19:30:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
