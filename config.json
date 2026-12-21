@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:00:52Z",
+  "updatedAt": "2026-12-21T00:27:30Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -26818,7 +26818,7 @@
       "tournament": "hong_kong",
       "name": "Hong Kong Tennis Open",
       "dates": {
-        "start": "2027-01-03",
+        "start": "2027-01-04",
         "end": "2027-01-10"
       },
       "courtType": "hard",
@@ -26877,7 +26877,7 @@
       "tournament": "australian_open",
       "name": "Australian Open",
       "dates": {
-        "start": "2027-01-10",
+        "start": "2027-01-17",
         "end": "2027-01-31"
       },
       "courtType": "hard",
