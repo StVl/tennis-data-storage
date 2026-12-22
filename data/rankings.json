@@ -987,7 +987,7 @@
     {
       "playerId": "li",
       "tour": "wta",
-      "current": 31,
+      "current": 32,
       "trend": "stable",
       "ytdPoints": 1681
     },
@@ -1043,9 +1043,9 @@
     {
       "playerId": "alexandrova",
       "tour": "wta",
-      "current": 32,
+      "current": 31,
       "trend": "up",
-      "ytdPoints": 1641
+      "ytdPoints": 1706
     },
     {
       "playerId": "parry",
@@ -1134,7 +1134,7 @@
     {
       "playerId": "tjen",
       "tour": "wta",
-      "current": 60,
+      "current": 59,
       "trend": "up",
       "ytdPoints": 1033
     },
@@ -1150,13 +1150,13 @@
       "tour": "wta",
       "current": 51,
       "trend": "stable",
-      "ytdPoints": 1124
+      "ytdPoints": 1109
     },
     {
       "playerId": "starodubtseva",
       "tour": "wta",
-      "current": 55,
-      "trend": "down",
+      "current": 54,
+      "trend": "stable",
       "ytdPoints": 1090
     },
     {
