@@ -603,7 +603,7 @@
     {
       "id": "medvedev_six_kings_slam_qf_2026",
       "playerId": "medvedev",
-      "opponentId": "musetti",
+      "opponentId": "de_minaur",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -613,8 +613,8 @@
       "liveScore": null
     },
     {
-      "id": "musetti_six_kings_slam_qf_2026",
-      "playerId": "musetti",
+      "id": "de_minaur_six_kings_slam_qf_2026",
+      "playerId": "de_minaur",
       "opponentId": "medvedev",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
