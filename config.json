@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T13:02:43Z",
+  "updatedAt": "2026-12-22T14:05:23Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2435,7 +2435,7 @@
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
+      "startAt": "2026-12-27T20:30:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -2447,7 +2447,7 @@
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
+      "startAt": "2026-12-27T20:30:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -2455,7 +2455,7 @@
     {
       "id": "medvedev_six_kings_slam_qf_2026",
       "playerId": "medvedev",
-      "opponentId": "musetti",
+      "opponentId": "de_minaur",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -2465,8 +2465,8 @@
       "liveScore": null
     },
     {
-      "id": "musetti_six_kings_slam_qf_2026",
-      "playerId": "musetti",
+      "id": "de_minaur_six_kings_slam_qf_2026",
+      "playerId": "de_minaur",
       "opponentId": "medvedev",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
@@ -25966,7 +25966,7 @@
     },
     {
       "playerId": "de_minaur",
-      "nextMatchId": null,
+      "nextMatchId": "de_minaur_six_kings_slam_qf_2026",
       "lastMatchIds": [
         "de_minaur_paris_r2_2026",
         "de_minaur_vienna_f_2026",
@@ -25984,7 +25984,7 @@
     },
     {
       "playerId": "musetti",
-      "nextMatchId": "musetti_six_kings_slam_qf_2026",
+      "nextMatchId": null,
       "lastMatchIds": [
         "musetti_davis_cup_f_2026",
         "musetti_davis_cup_sf_2026",
