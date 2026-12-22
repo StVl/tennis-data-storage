@@ -579,11 +579,11 @@
     {
       "id": "zverev_six_kings_slam_qf_2026",
       "playerId": "zverev",
-      "opponentId": "fritz",
+      "opponentId": "ruud",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-27T21:00:00+03:00",
+      "startAt": "2026-12-27T19:30:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -591,19 +591,7 @@
     {
       "id": "medvedev_six_kings_slam_qf_2026",
       "playerId": "medvedev",
-      "opponentId": "de_minaur",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "QF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "fritz_six_kings_slam_qf_2026",
-      "playerId": "fritz",
-      "opponentId": "zverev",
+      "opponentId": "musetti",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -613,13 +601,25 @@
       "liveScore": null
     },
     {
-      "id": "de_minaur_six_kings_slam_qf_2026",
-      "playerId": "de_minaur",
-      "opponentId": "medvedev",
+      "id": "ruud_six_kings_slam_qf_2026",
+      "playerId": "ruud",
+      "opponentId": "zverev",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
       "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "musetti_six_kings_slam_qf_2026",
+      "playerId": "musetti",
+      "opponentId": "medvedev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T21:00:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
