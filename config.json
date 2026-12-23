@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:04:07Z",
+  "updatedAt": "2026-12-23T15:07:27Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2429,33 +2429,33 @@
       "liveScore": null
     },
     {
-      "id": "medvedev_six_kings_slam_qf_2026",
-      "playerId": "medvedev",
-      "opponentId": "musetti",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "QF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "musetti_six_kings_slam_qf_2026",
-      "playerId": "musetti",
-      "opponentId": "medvedev",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "QF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-27T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
       "id": "zverev_six_kings_slam_qf_2026",
       "playerId": "zverev",
       "opponentId": "ruud",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "ruud_six_kings_slam_qf_2026",
+      "playerId": "ruud",
+      "opponentId": "zverev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "medvedev_six_kings_slam_qf_2026",
+      "playerId": "medvedev",
+      "opponentId": "musetti",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -2465,9 +2465,9 @@
       "liveScore": null
     },
     {
-      "id": "ruud_six_kings_slam_qf_2026",
-      "playerId": "ruud",
-      "opponentId": "zverev",
+      "id": "musetti_six_kings_slam_qf_2026",
+      "playerId": "musetti",
+      "opponentId": "medvedev",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
