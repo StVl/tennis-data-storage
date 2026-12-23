@@ -793,18 +793,6 @@
       "liveScore": null
     },
     {
-      "id": "andreeva_the_six_qf_2026",
-      "playerId": "andreeva",
-      "opponentId": "TBD",
-      "tournament": "NAVER x Hyundai Card THE SIX 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-26T20:30:00+09:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
       "id": "swiatek_the_six_qf_2026",
       "playerId": "swiatek",
       "opponentId": "paolini",
