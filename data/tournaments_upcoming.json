@@ -376,7 +376,15 @@
         "end": "2027-01-16"
       },
       "courtType": "hard",
-      "players": [],
+      "players": [
+        "stearns",
+        "wang",
+        "samsonova",
+        "snigur",
+        "frech",
+        "kartal",
+        "starodubtseva"
+      ],
       "status": "upcoming"
     }
   ]
