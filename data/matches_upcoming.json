@@ -639,11 +639,11 @@
     {
       "id": "zverev_six_kings_slam_sf_2026",
       "playerId": "zverev",
-      "opponentId": "djokovic",
+      "opponentId": "alcaraz",
       "tournament": "Six Kings Slam 2026",
       "stage": "SF",
       "surface": "indoor_hard",
-      "startAt": "2026-12-28T21:00:00+03:00",
+      "startAt": "2026-12-28T19:30:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -663,18 +663,6 @@
     {
       "id": "medvedev_six_kings_slam_sf_2026",
       "playerId": "medvedev",
-      "opponentId": "alcaraz",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "ruud_six_kings_slam_sf_2026",
-      "playerId": "ruud",
       "opponentId": "djokovic",
       "tournament": "Six Kings Slam 2026",
       "stage": "SF",
@@ -685,13 +673,25 @@
       "liveScore": null
     },
     {
-      "id": "musetti_six_kings_slam_sf_2026",
-      "playerId": "musetti",
+      "id": "ruud_six_kings_slam_sf_2026",
+      "playerId": "ruud",
       "opponentId": "alcaraz",
       "tournament": "Six Kings Slam 2026",
       "stage": "SF",
       "surface": "indoor_hard",
       "startAt": "2026-12-28T19:30:00+03:00",
+      "status": "upcoming",
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "id": "musetti_six_kings_slam_sf_2026",
+      "playerId": "musetti",
+      "opponentId": "djokovic",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T21:00:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
