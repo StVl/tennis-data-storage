@@ -825,8 +825,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-25T18:30:00+09:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "6-4, 3-2"
     },
     {
       "id": "paolini_the_six_qf_2026",
@@ -837,8 +837,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-25T18:30:00+09:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "4-6, 2-3"
     },
     {
       "id": "rybakina_the_six_sf_2026",
