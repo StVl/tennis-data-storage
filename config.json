@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T09:01:51Z",
+  "updatedAt": "2026-12-25T10:04:05Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2491,7 +2491,7 @@
     {
       "id": "zverev_six_kings_slam_sf_2026",
       "playerId": "zverev",
-      "opponentId": "djokovic",
+      "opponentId": "alcaraz",
       "tournament": "Six Kings Slam 2026",
       "stage": "SF",
       "surface": "indoor_hard",
@@ -2515,7 +2515,7 @@
     {
       "id": "medvedev_six_kings_slam_sf_2026",
       "playerId": "medvedev",
-      "opponentId": "alcaraz",
+      "opponentId": "djokovic",
       "tournament": "Six Kings Slam 2026",
       "stage": "SF",
       "surface": "indoor_hard",
@@ -2527,7 +2527,7 @@
     {
       "id": "ruud_six_kings_slam_sf_2026",
       "playerId": "ruud",
-      "opponentId": "djokovic",
+      "opponentId": "alcaraz",
       "tournament": "Six Kings Slam 2026",
       "stage": "SF",
       "surface": "indoor_hard",
@@ -2539,7 +2539,7 @@
     {
       "id": "musetti_six_kings_slam_sf_2026",
       "playerId": "musetti",
-      "opponentId": "alcaraz",
+      "opponentId": "djokovic",
       "tournament": "Six Kings Slam 2026",
       "stage": "SF",
       "surface": "indoor_hard",
