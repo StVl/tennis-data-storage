@@ -1,6 +1,30 @@
 {
   "matches": [
     {
+      "id": "sabalenka_the_six_qf_2026",
+      "playerId": "sabalenka",
+      "opponentId": "osaka",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-25T14:00:00+09:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-3, 6-1"
+    },
+    {
+      "id": "osaka_the_six_qf_2026",
+      "playerId": "osaka",
+      "opponentId": "sabalenka",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-25T14:00:00+09:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "6-3, 6-1"
+    },
+    {
       "id": "alexandrova_limoges_f_2026",
       "playerId": "alexandrova",
       "opponentId": "TBD",
