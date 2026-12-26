@@ -1,6 +1,30 @@
 {
   "matches": [
     {
+      "id": "andreeva_the_six_sf_2026",
+      "playerId": "andreeva",
+      "opponentId": "swiatek",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-26T18:30:00+09:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-4, 6-3"
+    },
+    {
+      "id": "swiatek_the_six_sf_2026",
+      "playerId": "swiatek",
+      "opponentId": "andreeva",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-26T18:30:00+09:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "4-6, 3-6"
+    },
+    {
       "id": "sabalenka_the_six_sf_2026",
       "playerId": "sabalenka",
       "opponentId": "rybakina",

@@ -577,33 +577,9 @@
       "liveScore": null
     },
     {
-      "id": "andreeva_the_six_sf_2026",
-      "playerId": "andreeva",
-      "opponentId": "swiatek",
-      "tournament": "NAVER x Hyundai Card THE SIX 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-26T18:30:00+09:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "6-4, 0-3"
-    },
-    {
-      "id": "swiatek_the_six_sf_2026",
-      "playerId": "swiatek",
-      "opponentId": "andreeva",
-      "tournament": "NAVER x Hyundai Card THE SIX 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-26T18:30:00+09:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "4-6, 3-0"
-    },
-    {
       "id": "sabalenka_the_six_f_2026",
       "playerId": "sabalenka",
-      "opponentId": "TBD",
+      "opponentId": "andreeva",
       "tournament": "NAVER x Hyundai Card THE SIX 2026",
       "stage": "F",
       "surface": "indoor_hard",
@@ -615,19 +591,7 @@
     {
       "id": "andreeva_the_six_f_2026",
       "playerId": "andreeva",
-      "opponentId": "TBD",
-      "tournament": "NAVER x Hyundai Card THE SIX 2026",
-      "stage": "F",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-27T14:00:00+09:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "swiatek_the_six_f_2026",
-      "playerId": "swiatek",
-      "opponentId": "TBD",
+      "opponentId": "sabalenka",
       "tournament": "NAVER x Hyundai Card THE SIX 2026",
       "stage": "F",
       "surface": "indoor_hard",
