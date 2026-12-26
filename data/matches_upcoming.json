@@ -585,8 +585,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-26T18:30:00+09:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "6-4, 0-3"
     },
     {
       "id": "swiatek_the_six_sf_2026",
@@ -597,8 +597,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-26T18:30:00+09:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "4-6, 3-0"
     },
     {
       "id": "sabalenka_the_six_f_2026",
