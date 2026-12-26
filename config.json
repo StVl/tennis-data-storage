@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:03:17Z",
+  "updatedAt": "2026-12-26T17:11:08Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2099,7 +2099,7 @@
       "tournament": "United Cup 2027",
       "stage": "RR1",
       "surface": "indoor_hard",
-      "startAt": "2027-01-01T11:30:00+08:00",
+      "startAt": "2027-01-01T10:00:00+08:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
