@@ -1,6 +1,30 @@
 {
   "matches": [
     {
+      "id": "sabalenka_the_six_sf_2026",
+      "playerId": "sabalenka",
+      "opponentId": "rybakina",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-26T14:00:00+09:00",
+      "status": "completed",
+      "result": "won",
+      "score": "5-7, 6-3, 6-4"
+    },
+    {
+      "id": "rybakina_the_six_sf_2026",
+      "playerId": "rybakina",
+      "opponentId": "sabalenka",
+      "tournament": "NAVER x Hyundai Card THE SIX 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-26T14:00:00+09:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "5-7, 6-3, 6-4"
+    },
+    {
       "id": "sabalenka_the_six_qf_2026",
       "playerId": "sabalenka",
       "opponentId": "osaka",
