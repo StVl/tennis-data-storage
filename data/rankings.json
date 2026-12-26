@@ -234,7 +234,7 @@
     },
     {
       "playerId": "rune",
-      "current": 323,
+      "current": 324,
       "seasonDelta": -332,
       "trend": "down",
       "ytdPoints": 170,
@@ -282,8 +282,8 @@
     },
     {
       "playerId": "diallo",
-      "current": 165,
-      "seasonDelta": -97,
+      "current": 166,
+      "seasonDelta": -98,
       "trend": "stable",
       "ytdPoints": 339,
       "seasonPoints": 332
@@ -514,8 +514,8 @@
     },
     {
       "playerId": "opelka",
-      "current": 279,
-      "seasonDelta": -175,
+      "current": 284,
+      "seasonDelta": -180,
       "trend": "down",
       "ytdPoints": 200,
       "seasonPoints": 206
@@ -546,10 +546,10 @@
     },
     {
       "playerId": "cazaux",
-      "current": 673,
-      "seasonDelta": -487,
-      "trend": "down",
-      "ytdPoints": 50,
+      "current": 464,
+      "seasonDelta": -278,
+      "trend": "up",
+      "ytdPoints": 103,
       "seasonPoints": -190
     },
     {
@@ -642,8 +642,8 @@
     },
     {
       "playerId": "bautista_agut",
-      "current": 252,
-      "seasonDelta": -182,
+      "current": 253,
+      "seasonDelta": -183,
       "trend": "down",
       "ytdPoints": 233,
       "seasonPoints": -162
@@ -690,10 +690,10 @@
     },
     {
       "playerId": "misolic",
-      "current": 545,
-      "seasonDelta": -508,
+      "current": 476,
+      "seasonDelta": -439,
       "trend": "up",
-      "ytdPoints": 74,
+      "ytdPoints": 99,
       "seasonPoints": 51
     },
     {
@@ -762,8 +762,8 @@
     },
     {
       "playerId": "kypson",
-      "current": 253,
-      "seasonDelta": 35,
+      "current": 254,
+      "seasonDelta": 34,
       "trend": "down",
       "ytdPoints": 233,
       "seasonPoints": 348
@@ -802,8 +802,8 @@
     },
     {
       "playerId": "tabur",
-      "current": 183,
-      "seasonDelta": 65,
+      "current": 184,
+      "seasonDelta": 64,
       "trend": "up",
       "ytdPoints": 308,
       "seasonPoints": 245
