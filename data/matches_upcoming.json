@@ -577,30 +577,6 @@
       "liveScore": null
     },
     {
-      "id": "sabalenka_the_six_f_2026",
-      "playerId": "sabalenka",
-      "opponentId": "andreeva",
-      "tournament": "NAVER x Hyundai Card THE SIX 2026",
-      "stage": "F",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-27T14:00:00+09:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "andreeva_the_six_f_2026",
-      "playerId": "andreeva",
-      "opponentId": "sabalenka",
-      "tournament": "NAVER x Hyundai Card THE SIX 2026",
-      "stage": "F",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-27T14:00:00+09:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
       "id": "medvedev_six_kings_slam_qf_2026",
       "playerId": "medvedev",
       "opponentId": "musetti",
