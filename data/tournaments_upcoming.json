@@ -321,7 +321,16 @@
         "tabilo",
         "tirante",
         "navone",
-        "norrie"
+        "norrie",
+        "baez",
+        "jm_cerundolo",
+        "mannarino",
+        "bellucci",
+        "marozsan",
+        "kecmanovic",
+        "ugo_carabelli",
+        "hanfmann",
+        "kopriva"
       ],
       "status": "upcoming"
     },
@@ -339,7 +348,15 @@
         "f_cerundolo",
         "khachanov",
         "vacherot",
-        "etcheverry"
+        "etcheverry",
+        "michelsen",
+        "humbert",
+        "van_de_zandschulp",
+        "borges",
+        "bergs",
+        "halys",
+        "griekspoor",
+        "shapovalov"
       ],
       "status": "upcoming"
     },
@@ -363,7 +380,10 @@
         "cirstea",
         "fernandez",
         "mboko",
-        "bencic"
+        "bencic",
+        "anisimova",
+        "bouzkova",
+        "ostapenko"
       ],
       "status": "upcoming"
     },
@@ -383,7 +403,8 @@
         "snigur",
         "frech",
         "kartal",
-        "starodubtseva"
+        "starodubtseva",
+        "tjen"
       ],
       "status": "upcoming"
     }

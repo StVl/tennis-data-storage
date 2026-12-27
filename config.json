@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T08:04:09Z",
+  "updatedAt": "2026-12-27T08:05:33Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -27131,7 +27131,16 @@
         "tabilo",
         "tirante",
         "navone",
-        "norrie"
+        "norrie",
+        "baez",
+        "jm_cerundolo",
+        "mannarino",
+        "bellucci",
+        "marozsan",
+        "kecmanovic",
+        "ugo_carabelli",
+        "hanfmann",
+        "kopriva"
       ],
       "status": "upcoming"
     },
@@ -27149,7 +27158,15 @@
         "f_cerundolo",
         "khachanov",
         "vacherot",
-        "etcheverry"
+        "etcheverry",
+        "michelsen",
+        "humbert",
+        "van_de_zandschulp",
+        "borges",
+        "bergs",
+        "halys",
+        "griekspoor",
+        "shapovalov"
       ],
       "status": "upcoming"
     },
