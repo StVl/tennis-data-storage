@@ -1,6 +1,30 @@
 {
   "matches": [
     {
+      "id": "medvedev_six_kings_slam_qf_2026",
+      "playerId": "medvedev",
+      "opponentId": "musetti",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "completed",
+      "result": "won",
+      "score": "7-5, 6-3"
+    },
+    {
+      "id": "musetti_six_kings_slam_qf_2026",
+      "playerId": "musetti",
+      "opponentId": "medvedev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T19:30:00+03:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "5-7, 3-6"
+    },
+    {
       "id": "andreeva_the_six_f_2026",
       "playerId": "andreeva",
       "opponentId": "sabalenka",
