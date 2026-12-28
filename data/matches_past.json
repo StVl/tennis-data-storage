@@ -1,9 +1,33 @@
 {
   "matches": [
     {
-      "id": "medvedev_six_kings_slam_qf_2026",
-      "playerId": "medvedev",
-      "opponentId": "musetti",
+      "id": "zverev_six_kings_slam_qf_2026",
+      "playerId": "zverev",
+      "opponentId": "ruud",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T21:00:00+03:00",
+      "status": "completed",
+      "result": "won",
+      "score": "7-6, 6-3"
+    },
+    {
+      "id": "ruud_six_kings_slam_qf_2026",
+      "playerId": "ruud",
+      "opponentId": "zverev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "QF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-27T21:00:00+03:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "6-7, 3-6"
+    },
+    {
+      "id": "musetti_six_kings_slam_qf_2026",
+      "playerId": "musetti",
+      "opponentId": "medvedev",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
@@ -13,9 +37,9 @@
       "score": "7-5, 6-3"
     },
     {
-      "id": "musetti_six_kings_slam_qf_2026",
-      "playerId": "musetti",
-      "opponentId": "medvedev",
+      "id": "medvedev_six_kings_slam_qf_2026",
+      "playerId": "medvedev",
+      "opponentId": "musetti",
       "tournament": "Six Kings Slam 2026",
       "stage": "QF",
       "surface": "indoor_hard",
