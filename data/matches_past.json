@@ -1,6 +1,30 @@
 {
   "matches": [
     {
+      "id": "alcaraz_six_kings_slam_sf_2026",
+      "playerId": "alcaraz",
+      "opponentId": "musetti",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T19:50:00+03:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "4-6, 5-7"
+    },
+    {
+      "id": "musetti_six_kings_slam_sf_2026",
+      "playerId": "musetti",
+      "opponentId": "alcaraz",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T19:50:00+03:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-4, 7-5"
+    },
+    {
       "id": "zverev_six_kings_slam_qf_2026",
       "playerId": "zverev",
       "opponentId": "ruud",

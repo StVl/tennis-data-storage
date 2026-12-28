@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:03:20Z",
+  "updatedAt": "2026-12-28T19:06:50Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2429,30 +2429,6 @@
       "liveScore": null
     },
     {
-      "id": "alcaraz_six_kings_slam_sf_2026",
-      "playerId": "alcaraz",
-      "opponentId": "musetti",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T19:50:00+03:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "4-6, 3-2"
-    },
-    {
-      "id": "musetti_six_kings_slam_sf_2026",
-      "playerId": "musetti",
-      "opponentId": "alcaraz",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T19:50:00+03:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "6-4, 2-3"
-    },
-    {
       "id": "zverev_six_kings_slam_sf_2026",
       "playerId": "zverev",
       "opponentId": "djokovic",
@@ -2461,8 +2437,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-28T21:00:00+03:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "1-2"
     },
     {
       "id": "djokovic_six_kings_slam_sf_2026",
@@ -2473,24 +2449,12 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-28T21:00:00+03:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "2-1"
     },
     {
       "id": "alcaraz_six_kings_slam_3p_2026",
       "playerId": "alcaraz",
-      "opponentId": "TBD",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "3P",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-30T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "musetti_six_kings_slam_3p_2026",
-      "playerId": "musetti",
       "opponentId": "TBD",
       "tournament": "Six Kings Slam 2026",
       "stage": "3P",
@@ -2520,18 +2484,6 @@
       "stage": "3P",
       "surface": "indoor_hard",
       "startAt": "2026-12-30T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "alcaraz_six_kings_slam_f_2026",
-      "playerId": "alcaraz",
-      "opponentId": "TBD",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "F",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-30T21:00:00+03:00",
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
@@ -2571,6 +2523,30 @@
       "status": "upcoming",
       "isLive": false,
       "liveScore": null
+    },
+    {
+      "id": "alcaraz_six_kings_slam_sf_2026",
+      "playerId": "alcaraz",
+      "opponentId": "musetti",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T19:50:00+03:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "4-6, 5-7"
+    },
+    {
+      "id": "musetti_six_kings_slam_sf_2026",
+      "playerId": "musetti",
+      "opponentId": "alcaraz",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T19:50:00+03:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-4, 7-5"
     },
     {
       "id": "zverev_six_kings_slam_qf_2026",
@@ -26008,11 +25984,11 @@
     },
     {
       "playerId": "alcaraz",
-      "nextMatchId": "alcaraz_six_kings_slam_sf_2026",
+      "nextMatchId": "alcaraz_six_kings_slam_3p_2026",
       "lastMatchIds": [
+        "alcaraz_six_kings_slam_sf_2026",
         "alcaraz_davis_cup_f_2026",
-        "alcaraz_davis_cup_sf_2026",
-        "alcaraz_atpfinals_f_2026"
+        "alcaraz_davis_cup_sf_2026"
       ]
     },
     {
@@ -26080,11 +26056,11 @@
     },
     {
       "playerId": "musetti",
-      "nextMatchId": "musetti_six_kings_slam_sf_2026",
+      "nextMatchId": "musetti_six_kings_slam_f_2026",
       "lastMatchIds": [
+        "musetti_six_kings_slam_sf_2026",
         "musetti_six_kings_slam_qf_2026",
-        "musetti_davis_cup_f_2026",
-        "musetti_davis_cup_sf_2026"
+        "musetti_davis_cup_f_2026"
       ]
     },
     {
