@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T20:02:33Z",
+  "updatedAt": "2026-12-28T21:02:16Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2429,45 +2429,9 @@
       "liveScore": null
     },
     {
-      "id": "zverev_six_kings_slam_sf_2026",
-      "playerId": "zverev",
-      "opponentId": "djokovic",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T21:00:00+03:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "3-6, 0-0"
-    },
-    {
-      "id": "djokovic_six_kings_slam_sf_2026",
-      "playerId": "djokovic",
-      "opponentId": "zverev",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T21:00:00+03:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "6-3, 0-0"
-    },
-    {
       "id": "alcaraz_six_kings_slam_3p_2026",
       "playerId": "alcaraz",
-      "opponentId": "TBD",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "3P",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-30T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "djokovic_six_kings_slam_3p_2026",
-      "playerId": "djokovic",
-      "opponentId": "TBD",
+      "opponentId": "zverev",
       "tournament": "Six Kings Slam 2026",
       "stage": "3P",
       "surface": "indoor_hard",
@@ -2479,7 +2443,7 @@
     {
       "id": "zverev_six_kings_slam_3p_2026",
       "playerId": "zverev",
-      "opponentId": "TBD",
+      "opponentId": "alcaraz",
       "tournament": "Six Kings Slam 2026",
       "stage": "3P",
       "surface": "indoor_hard",
@@ -2491,7 +2455,7 @@
     {
       "id": "djokovic_six_kings_slam_f_2026",
       "playerId": "djokovic",
-      "opponentId": "TBD",
+      "opponentId": "musetti",
       "tournament": "Six Kings Slam 2026",
       "stage": "F",
       "surface": "indoor_hard",
@@ -2503,19 +2467,7 @@
     {
       "id": "musetti_six_kings_slam_f_2026",
       "playerId": "musetti",
-      "opponentId": "TBD",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "F",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-30T21:00:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "zverev_six_kings_slam_f_2026",
-      "playerId": "zverev",
-      "opponentId": "TBD",
+      "opponentId": "djokovic",
       "tournament": "Six Kings Slam 2026",
       "stage": "F",
       "surface": "indoor_hard",
@@ -25970,6 +25922,30 @@
       "status": "completed",
       "result": "won",
       "score": "6-3, 6-2"
+    },
+    {
+      "id": "zverev_six_kings_slam_sf_2026",
+      "playerId": "zverev",
+      "opponentId": "djokovic",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T21:00:00+03:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "3-6, 4-6"
+    },
+    {
+      "id": "djokovic_six_kings_slam_sf_2026",
+      "playerId": "djokovic",
+      "opponentId": "zverev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T21:00:00+03:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-3, 6-4"
     }
   ],
   "playerCards": [
@@ -25993,20 +25969,20 @@
     },
     {
       "playerId": "zverev",
-      "nextMatchId": "zverev_six_kings_slam_sf_2026",
+      "nextMatchId": "zverev_six_kings_slam_3p_2026",
       "lastMatchIds": [
+        "zverev_six_kings_slam_sf_2026",
         "zverev_six_kings_slam_qf_2026",
-        "zverev_davis_cup_qf_2026",
-        "zverev_atpfinals_f_2026"
+        "zverev_davis_cup_qf_2026"
       ]
     },
     {
       "playerId": "djokovic",
-      "nextMatchId": "djokovic_six_kings_slam_sf_2026",
+      "nextMatchId": "djokovic_six_kings_slam_f_2026",
       "lastMatchIds": [
+        "djokovic_six_kings_slam_sf_2026",
         "djokovic_paris_r2_2026",
-        "djokovic_paris_r1_2026",
-        "djokovic_basel_r16_2026"
+        "djokovic_paris_r1_2026"
       ]
     },
     {

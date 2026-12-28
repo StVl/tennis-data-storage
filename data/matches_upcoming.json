@@ -577,45 +577,9 @@
       "liveScore": null
     },
     {
-      "id": "zverev_six_kings_slam_sf_2026",
-      "playerId": "zverev",
-      "opponentId": "djokovic",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T21:00:00+03:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "3-6, 0-0"
-    },
-    {
-      "id": "djokovic_six_kings_slam_sf_2026",
-      "playerId": "djokovic",
-      "opponentId": "zverev",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T21:00:00+03:00",
-      "status": "upcoming",
-      "isLive": true,
-      "liveScore": "6-3, 0-0"
-    },
-    {
       "id": "alcaraz_six_kings_slam_3p_2026",
       "playerId": "alcaraz",
-      "opponentId": "TBD",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "3P",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-30T19:30:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "djokovic_six_kings_slam_3p_2026",
-      "playerId": "djokovic",
-      "opponentId": "TBD",
+      "opponentId": "zverev",
       "tournament": "Six Kings Slam 2026",
       "stage": "3P",
       "surface": "indoor_hard",
@@ -627,7 +591,7 @@
     {
       "id": "zverev_six_kings_slam_3p_2026",
       "playerId": "zverev",
-      "opponentId": "TBD",
+      "opponentId": "alcaraz",
       "tournament": "Six Kings Slam 2026",
       "stage": "3P",
       "surface": "indoor_hard",
@@ -639,7 +603,7 @@
     {
       "id": "djokovic_six_kings_slam_f_2026",
       "playerId": "djokovic",
-      "opponentId": "TBD",
+      "opponentId": "musetti",
       "tournament": "Six Kings Slam 2026",
       "stage": "F",
       "surface": "indoor_hard",
@@ -651,19 +615,7 @@
     {
       "id": "musetti_six_kings_slam_f_2026",
       "playerId": "musetti",
-      "opponentId": "TBD",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "F",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-30T21:00:00+03:00",
-      "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "id": "zverev_six_kings_slam_f_2026",
-      "playerId": "zverev",
-      "opponentId": "TBD",
+      "opponentId": "djokovic",
       "tournament": "Six Kings Slam 2026",
       "stage": "F",
       "surface": "indoor_hard",
