@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T17:01:21Z",
+  "updatedAt": "2026-12-28T18:03:20Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2437,8 +2437,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-28T19:50:00+03:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "4-6, 3-2"
     },
     {
       "id": "musetti_six_kings_slam_sf_2026",
@@ -2449,8 +2449,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-28T19:50:00+03:00",
       "status": "upcoming",
-      "isLive": false,
-      "liveScore": null
+      "isLive": true,
+      "liveScore": "6-4, 2-3"
     },
     {
       "id": "zverev_six_kings_slam_sf_2026",
