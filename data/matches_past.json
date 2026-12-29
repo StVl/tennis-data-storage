@@ -1,6 +1,30 @@
 {
   "matches": [
     {
+      "id": "zverev_six_kings_slam_sf_2026",
+      "playerId": "zverev",
+      "opponentId": "djokovic",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T21:30:00+03:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-3, 6-4"
+    },
+    {
+      "id": "djokovic_six_kings_slam_sf_2026",
+      "playerId": "djokovic",
+      "opponentId": "zverev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "SF",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-28T21:30:00+03:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "3-6, 4-6"
+    },
+    {
       "id": "alcaraz_six_kings_slam_sf_2026",
       "playerId": "alcaraz",
       "opponentId": "musetti",
@@ -25150,30 +25174,6 @@
       "status": "completed",
       "result": "lost",
       "score": "4-6, 5-7"
-    },
-    {
-      "id": "zverev_six_kings_slam_sf_2026",
-      "playerId": "zverev",
-      "opponentId": "djokovic",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T21:00:00+03:00",
-      "status": "completed",
-      "result": "lost",
-      "score": "3-6, 4-6"
-    },
-    {
-      "id": "djokovic_six_kings_slam_sf_2026",
-      "playerId": "djokovic",
-      "opponentId": "zverev",
-      "tournament": "Six Kings Slam 2026",
-      "stage": "SF",
-      "surface": "indoor_hard",
-      "startAt": "2026-12-28T21:00:00+03:00",
-      "status": "completed",
-      "result": "won",
-      "score": "6-3, 6-4"
     }
   ]
 }
