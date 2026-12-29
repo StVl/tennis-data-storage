@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:06:06Z",
+  "updatedAt": "2026-12-29T19:02:22Z",
   "playStyles": [
     {
       "id": "aggressive_baseliner",
@@ -2485,8 +2485,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-28T21:30:00+03:00",
       "status": "completed",
-      "result": "won",
-      "score": "6-3, 6-4"
+      "result": "lost",
+      "score": "3-6, 4-6"
     },
     {
       "id": "djokovic_six_kings_slam_sf_2026",
@@ -2497,8 +2497,8 @@
       "surface": "indoor_hard",
       "startAt": "2026-12-28T21:30:00+03:00",
       "status": "completed",
-      "result": "lost",
-      "score": "3-6, 4-6"
+      "result": "won",
+      "score": "6-3, 6-4"
     },
     {
       "id": "alcaraz_six_kings_slam_sf_2026",
