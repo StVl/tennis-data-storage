@@ -1,6 +1,30 @@
 {
   "matches": [
     {
+      "id": "alcaraz_six_kings_slam_3p_2026",
+      "playerId": "alcaraz",
+      "opponentId": "zverev",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "3P",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-30T19:30:00+03:00",
+      "status": "completed",
+      "result": "won",
+      "score": "6-3, 6-1"
+    },
+    {
+      "id": "zverev_six_kings_slam_3p_2026",
+      "playerId": "zverev",
+      "opponentId": "alcaraz",
+      "tournament": "Six Kings Slam 2026",
+      "stage": "3P",
+      "surface": "indoor_hard",
+      "startAt": "2026-12-30T19:30:00+03:00",
+      "status": "completed",
+      "result": "lost",
+      "score": "3-6, 1-6"
+    },
+    {
       "id": "zverev_six_kings_slam_sf_2026",
       "playerId": "zverev",
       "opponentId": "djokovic",
