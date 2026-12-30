@@ -234,7 +234,7 @@
     },
     {
       "playerId": "rune",
-      "current": 324,
+      "current": 322,
       "seasonDelta": -332,
       "trend": "down",
       "ytdPoints": 170,
@@ -282,8 +282,8 @@
     },
     {
       "playerId": "diallo",
-      "current": 166,
-      "seasonDelta": -98,
+      "current": 165,
+      "seasonDelta": -97,
       "trend": "stable",
       "ytdPoints": 339,
       "seasonPoints": 332
@@ -514,8 +514,8 @@
     },
     {
       "playerId": "opelka",
-      "current": 284,
-      "seasonDelta": -180,
+      "current": 282,
+      "seasonDelta": -178,
       "trend": "down",
       "ytdPoints": 200,
       "seasonPoints": 206
@@ -546,8 +546,8 @@
     },
     {
       "playerId": "cazaux",
-      "current": 464,
-      "seasonDelta": -278,
+      "current": 465,
+      "seasonDelta": -279,
       "trend": "up",
       "ytdPoints": 103,
       "seasonPoints": -190
@@ -634,8 +634,8 @@
     },
     {
       "playerId": "spizzirri",
-      "current": 266,
-      "seasonDelta": -21,
+      "current": 264,
+      "seasonDelta": -19,
       "trend": "down",
       "ytdPoints": 223,
       "seasonPoints": 267
@@ -690,8 +690,8 @@
     },
     {
       "playerId": "misolic",
-      "current": 476,
-      "seasonDelta": -439,
+      "current": 478,
+      "seasonDelta": -441,
       "trend": "up",
       "ytdPoints": 99,
       "seasonPoints": 51
@@ -762,8 +762,8 @@
     },
     {
       "playerId": "kypson",
-      "current": 254,
-      "seasonDelta": 34,
+      "current": 252,
+      "seasonDelta": 36,
       "trend": "down",
       "ytdPoints": 233,
       "seasonPoints": 348
@@ -794,16 +794,16 @@
     },
     {
       "playerId": "garin",
-      "current": 265,
-      "seasonDelta": -155,
+      "current": 263,
+      "seasonDelta": -153,
       "trend": "down",
       "ytdPoints": 224,
       "seasonPoints": 86
     },
     {
       "playerId": "tabur",
-      "current": 184,
-      "seasonDelta": 64,
+      "current": 183,
+      "seasonDelta": 65,
       "trend": "up",
       "ytdPoints": 308,
       "seasonPoints": 245
