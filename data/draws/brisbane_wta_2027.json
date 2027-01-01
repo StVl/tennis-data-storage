@@ -1,0 +1,918 @@
+{
+ "edition": "brisbane_wta_2027",
+ "tour": "wta",
+ "sourceId": 800,
+ "source": "https://wtafiles.wtatennis.com/pdf/draws/2027/800/MDS.pdf",
+ "released": "2027-01-01T17:09:00",
+ "title": "Brisbane International presented by ANZ Brisbane AUS",
+ "location": "Brisbane, AUS",
+ "category": "WTA 500",
+ "drawSize": 48,
+ "slots": 64,
+ "entries": [
+  {
+   "pos": 1,
+   "last": "Rybakina",
+   "first": "Elena",
+   "truncated": false,
+   "seed": 1,
+   "entry": null,
+   "country": "KAZ"
+  },
+  {
+   "pos": 2,
+   "bye": true
+  },
+  {
+   "pos": 3,
+   "last": "Maria",
+   "first": "Tatjana",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "GER"
+  },
+  {
+   "pos": 4,
+   "last": "Boulter",
+   "first": "Katie",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "GBR"
+  },
+  {
+   "pos": 5,
+   "last": "Stearns",
+   "first": "Peyton",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "USA"
+  },
+  {
+   "pos": 6,
+   "last": "Sonmez",
+   "first": "Zeynep",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "TUR"
+  },
+  {
+   "pos": 7,
+   "bye": true
+  },
+  {
+   "pos": 8,
+   "last": "Kalinskaya",
+   "first": "Anna",
+   "truncated": false,
+   "seed": 15,
+   "entry": null,
+   "country": null
+  },
+  {
+   "pos": 9,
+   "last": "Osaka",
+   "first": "Naomi",
+   "truncated": false,
+   "seed": 9,
+   "entry": null,
+   "country": "JPN"
+  },
+  {
+   "pos": 10,
+   "bye": true
+  },
+  {
+   "pos": 11,
+   "last": "Li",
+   "first": "Ann",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "USA"
+  },
+  {
+   "pos": 12,
+   "last": "Samsonova",
+   "first": "Liudmila",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": null
+  },
+  {
+   "pos": 13,
+   "last": "Alexandrova",
+   "first": "Ekaterina",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": null
+  },
+  {
+   "pos": 14,
+   "last": "Bejlek",
+   "first": "Sara",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "CZE"
+  },
+  {
+   "pos": 15,
+   "bye": true
+  },
+  {
+   "pos": 16,
+   "last": "Kostyuk",
+   "first": "Marta",
+   "truncated": false,
+   "seed": 7,
+   "entry": null,
+   "country": "UKR"
+  },
+  {
+   "pos": 17,
+   "last": "Sabalenka",
+   "first": "Aryna",
+   "truncated": false,
+   "seed": 3,
+   "entry": null,
+   "country": null
+  },
+  {
+   "pos": 18,
+   "bye": true
+  },
+  {
+   "pos": 19,
+   "last": "Qualifier",
+   "first": null,
+   "truncated": false,
+   "seed": null,
+   "entry": "Q",
+   "country": null
+  },
+  {
+   "pos": 20,
+   "last": "Preston",
+   "first": "Taylah",
+   "truncated": false,
+   "seed": null,
+   "entry": "WC",
+   "country": "AUS"
+  },
+  {
+   "pos": 21,
+   "last": "Paolini",
+   "first": "Jasmine",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "ITA"
+  },
+  {
+   "pos": 22,
+   "last": "Kalinina",
+   "first": "Anhelina",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "UKR"
+  },
+  {
+   "pos": 23,
+   "bye": true
+  },
+  {
+   "pos": 24,
+   "last": "Bouzkova",
+   "first": "Marie",
+   "truncated": false,
+   "seed": 13,
+   "entry": null,
+   "country": "CZE"
+  },
+  {
+   "pos": 25,
+   "last": "Zheng",
+   "first": "Qinwen",
+   "truncated": false,
+   "seed": 11,
+   "entry": null,
+   "country": "CHN"
+  },
+  {
+   "pos": 26,
+   "bye": true
+  },
+  {
+   "pos": 27,
+   "last": "Qualifier",
+   "first": null,
+   "truncated": false,
+   "seed": null,
+   "entry": "Q",
+   "country": null
+  },
+  {
+   "pos": 28,
+   "last": "Tagger",
+   "first": "Lilli",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "AUT"
+  },
+  {
+   "pos": 29,
+   "last": "Starodubtseva",
+   "first": "Yuliia",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "UKR"
+  },
+  {
+   "pos": 30,
+   "last": "Qualifier",
+   "first": null,
+   "truncated": false,
+   "seed": null,
+   "entry": "Q",
+   "country": null
+  },
+  {
+   "pos": 31,
+   "bye": true
+  },
+  {
+   "pos": 32,
+   "last": "Shnaider",
+   "first": "Diana",
+   "truncated": false,
+   "seed": 8,
+   "entry": null,
+   "country": null
+  },
+  {
+   "pos": 33,
+   "last": "Swiatek",
+   "first": "Iga",
+   "truncated": false,
+   "seed": 6,
+   "entry": null,
+   "country": "POL"
+  },
+  {
+   "pos": 34,
+   "bye": true
+  },
+  {
+   "pos": 35,
+   "last": "Potapova",
+   "first": "Anastasia",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "AUT"
+  },
+  {
+   "pos": 36,
+   "last": "Qualifier",
+   "first": null,
+   "truncated": false,
+   "seed": null,
+   "entry": "Q",
+   "country": null
+  },
+  {
+   "pos": 37,
+   "last": "Bartunkova",
+   "first": "Nikola",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "CZE"
+  },
+  {
+   "pos": 38,
+   "last": "Frech",
+   "first": "Magdalena",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "POL"
+  },
+  {
+   "pos": 39,
+   "bye": true
+  },
+  {
+   "pos": 40,
+   "last": "Fernandez",
+   "first": "Leylah",
+   "truncated": false,
+   "seed": 10,
+   "entry": null,
+   "country": "CAN"
+  },
+  {
+   "pos": 41,
+   "last": "Ostapenko",
+   "first": "Jelena",
+   "truncated": false,
+   "seed": 14,
+   "entry": null,
+   "country": "LAT"
+  },
+  {
+   "pos": 42,
+   "bye": true
+  },
+  {
+   "pos": 43,
+   "last": "Rakhimova",
+   "first": "Kamilla",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "UZB"
+  },
+  {
+   "pos": 44,
+   "last": "Kasatkina",
+   "first": "Daria",
+   "truncated": false,
+   "seed": null,
+   "entry": "WC",
+   "country": "AUS"
+  },
+  {
+   "pos": 45,
+   "last": "Joint",
+   "first": "Maya",
+   "truncated": false,
+   "seed": null,
+   "entry": "WC",
+   "country": "AUS"
+  },
+  {
+   "pos": 46,
+   "last": "Qualifier",
+   "first": null,
+   "truncated": false,
+   "seed": null,
+   "entry": "Q",
+   "country": null
+  },
+  {
+   "pos": 47,
+   "bye": true
+  },
+  {
+   "pos": 48,
+   "last": "Pegula",
+   "first": "Jessica",
+   "truncated": false,
+   "seed": 4,
+   "entry": null,
+   "country": "USA"
+  },
+  {
+   "pos": 49,
+   "last": "Muchova",
+   "first": "Karolina",
+   "truncated": false,
+   "seed": 5,
+   "entry": null,
+   "country": "CZE"
+  },
+  {
+   "pos": 50,
+   "bye": true
+  },
+  {
+   "pos": 51,
+   "last": "Jones",
+   "first": "Emerson",
+   "truncated": false,
+   "seed": null,
+   "entry": "WC",
+   "country": "AUS"
+  },
+  {
+   "pos": 52,
+   "last": "Bucsa",
+   "first": "Cristina",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "ESP"
+  },
+  {
+   "pos": 53,
+   "last": "Parks",
+   "first": "Alycia",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "USA"
+  },
+  {
+   "pos": 54,
+   "last": "Ruse",
+   "first": "Elena-Gabriela",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "ROU"
+  },
+  {
+   "pos": 55,
+   "bye": true
+  },
+  {
+   "pos": 56,
+   "last": "Anisimova",
+   "first": "Amanda",
+   "truncated": false,
+   "seed": 12,
+   "entry": null,
+   "country": "USA"
+  },
+  {
+   "pos": 57,
+   "last": "Navarro",
+   "first": "Emma",
+   "truncated": false,
+   "seed": 16,
+   "entry": null,
+   "country": "USA"
+  },
+  {
+   "pos": 58,
+   "bye": true
+  },
+  {
+   "pos": 59,
+   "last": "Qualifier",
+   "first": null,
+   "truncated": false,
+   "seed": null,
+   "entry": "Q",
+   "country": null
+  },
+  {
+   "pos": 60,
+   "last": "Snigur",
+   "first": "Daria",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "UKR"
+  },
+  {
+   "pos": 61,
+   "last": "Krueger",
+   "first": "Ashlyn",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "USA"
+  },
+  {
+   "pos": 62,
+   "last": "Birrell",
+   "first": "Kimberly",
+   "truncated": false,
+   "seed": null,
+   "entry": null,
+   "country": "AUS"
+  },
+  {
+   "pos": 63,
+   "bye": true
+  },
+  {
+   "pos": 64,
+   "last": "Andreeva",
+   "first": "Mirra",
+   "truncated": false,
+   "seed": 2,
+   "entry": null,
+   "country": null
+  }
+ ],
+ "rounds": [
+  {
+   "code": "R64",
+   "matches": [
+    {
+     "pos": 2,
+     "top": 3,
+     "bottom": 4,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 3,
+     "top": 5,
+     "bottom": 6,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 6,
+     "top": 11,
+     "bottom": 12,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 7,
+     "top": 13,
+     "bottom": 14,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 10,
+     "top": 19,
+     "bottom": 20,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 11,
+     "top": 21,
+     "bottom": 22,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 14,
+     "top": 27,
+     "bottom": 28,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 15,
+     "top": 29,
+     "bottom": 30,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 18,
+     "top": 35,
+     "bottom": 36,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 19,
+     "top": 37,
+     "bottom": 38,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 22,
+     "top": 43,
+     "bottom": 44,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 23,
+     "top": 45,
+     "bottom": 46,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 26,
+     "top": 51,
+     "bottom": 52,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 27,
+     "top": 53,
+     "bottom": 54,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 30,
+     "top": 59,
+     "bottom": 60,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 31,
+     "top": 61,
+     "bottom": 62,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    }
+   ]
+  },
+  {
+   "code": "R32",
+   "matches": [
+    {
+     "pos": 1,
+     "top": 1,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 2,
+     "top": null,
+     "bottom": 8,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 3,
+     "top": 9,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 4,
+     "top": null,
+     "bottom": 16,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 5,
+     "top": 17,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 6,
+     "top": null,
+     "bottom": 24,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 7,
+     "top": 25,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 8,
+     "top": null,
+     "bottom": 32,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 9,
+     "top": 33,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 10,
+     "top": null,
+     "bottom": 40,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 11,
+     "top": 41,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 12,
+     "top": null,
+     "bottom": 48,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 13,
+     "top": 49,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 14,
+     "top": null,
+     "bottom": 56,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 15,
+     "top": 57,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 16,
+     "top": null,
+     "bottom": 64,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    }
+   ]
+  },
+  {
+   "code": "R16",
+   "matches": [
+    {
+     "pos": 1,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 2,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 3,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 4,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 5,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 6,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 7,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 8,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    }
+   ]
+  },
+  {
+   "code": "QF",
+   "matches": [
+    {
+     "pos": 1,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 2,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 3,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 4,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    }
+   ]
+  },
+  {
+   "code": "SF",
+   "matches": [
+    {
+     "pos": 1,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    },
+    {
+     "pos": 2,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    }
+   ]
+  },
+  {
+   "code": "F",
+   "matches": [
+    {
+     "pos": 1,
+     "top": null,
+     "bottom": null,
+     "winner": null,
+     "score": null,
+     "outcome": null
+    }
+   ]
+  }
+ ]
+}
